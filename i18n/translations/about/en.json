@@ -1,0 +1,143 @@
+{
+  "metaTitle": "About | [[siteName]]",
+  "metaDescription": "[[siteName]] is a software development and digital solutions company that designs, builds and evolves technology together with the businesses it supports.",
+  "hero": {
+    "kicker": "About [[siteName]]",
+    "title": "Building technology through collaboration",
+    "intro": "We are a software development and digital solutions company working alongside businesses to design, build and evolve technology that meets their real needs.",
+    "cta": "Discover our approach",
+    "note": "Built on shared decisions and direct engineering",
+    "panelTitle": "How we work together",
+    "flow": {
+      "roadmap": {
+        "title": "Shared roadmap",
+        "text": "Regular technical alignment",
+        "status": "Ongoing"
+      },
+      "engineering": {
+        "title": "Direct engineering",
+        "text": "You talk to the people building it",
+        "status": "Direct"
+      },
+      "iteration": {
+        "title": "Iterative delivery",
+        "text": "Validate, deploy, adapt"
+      }
+    }
+  },
+  "who": {
+    "kicker": "Who we are",
+    "title": "A partner in engineering, not just a service provider.",
+    "paragraphs": [
+      "[[siteName]] is a software development and digital solutions company that helps businesses turn their ideas, challenges and ambitions into meaningful technology.",
+      "Our expertise spans web development, custom software, modern content management solutions including Payload CMS, SaaS applications, search engine optimization and AI-powered solutions.",
+      "We believe that meaningful technology starts with understanding the business behind it. By combining technical expertise with close collaboration, we create practical, reliable and scalable digital solutions designed to evolve alongside the businesses we support."
+    ],
+    "commitmentsTitle": "Our commitments",
+    "commitments": {
+      "purpose": {
+        "title": "Engineering with purpose",
+        "text": "Direct access to experienced developers who prioritize clarity and sound structure over buzzwords."
+      },
+      "collaboration": {
+        "title": "Collaborative mindset",
+        "text": "Shared ownership, transparent trade-offs and decisions made together throughout delivery."
+      },
+      "longevity": {
+        "title": "Built for longevity",
+        "text": "Maintainable, scalable foundations designed to adapt without costly rebuilds."
+      }
+    }
+  },
+  "drive": {
+    "kicker": "What drives us",
+    "title": "Purposeful technology built for lasting impact.",
+    "mission": {
+      "label": "Our mission",
+      "statement": "Help businesses make better use of technology through collaborative development, thoughtful engineering and solutions designed around their actual needs.",
+      "note": "Impact focus · Practical execution"
+    },
+    "vision": {
+      "label": "Our vision",
+      "statement": "Build lasting technology partnerships where businesses and technical teams work together to create, improve and scale digital solutions.",
+      "note": "Long-term focus · Lasting partnerships"
+    }
+  },
+  "values": {
+    "kicker": "Our core values",
+    "title": "The principles behind our work.",
+    "items": {
+      "collaboration": {
+        "title": "Collaboration",
+        "text": "We work with our clients, not simply for them. Ideas, feedback and decisions are shared openly throughout every project.",
+        "note": "Shared stewardship"
+      },
+      "understanding": {
+        "title": "Understanding before building",
+        "text": "We take the time to understand business objectives, challenges and how people actually work before proposing technical solutions.",
+        "note": "Clarity comes first"
+      },
+      "quality": {
+        "title": "Engineering quality",
+        "text": "We prioritize maintainability, security, performance and thoughtful technical decisions that avoid accumulating technical debt."
+      },
+      "transparency": {
+        "title": "Transparency",
+        "text": "We communicate clearly, share progress openly and explain the technical trade-offs behind each decision."
+      },
+      "evolution": {
+        "title": "Continuous evolution",
+        "text": "We design modular solutions with the future in mind, so platforms can grow as your business changes."
+      }
+    }
+  },
+  "approach": {
+    "kicker": "Our collaborative approach",
+    "title": "From shared ideas to lasting solutions.",
+    "intro": "Every project is a collaborative journey. We combine business understanding, shared decisions and technical expertise to build solutions that evolve with your needs.",
+    "steps": {
+      "understand": {
+        "stage": "Discover",
+        "title": "Understand",
+        "text": "Explore your business, objectives, constraints and user needs in detail.",
+        "note": "Context first"
+      },
+      "codesign": {
+        "stage": "Shape",
+        "title": "Co-design",
+        "text": "Discuss the architecture, define priorities and shape the solution together.",
+        "note": "Shared plans"
+      },
+      "build": {
+        "stage": "Engineer",
+        "title": "Build",
+        "text": "Turn shared specifications into reliable, secure, production-ready technology.",
+        "note": "Careful craft"
+      },
+      "validate": {
+        "stage": "Refine",
+        "title": "Validate",
+        "text": "Review progress, gather feedback and refine the implementation together.",
+        "note": "Tested in practice"
+      },
+      "evolve": {
+        "stage": "Scale",
+        "title": "Evolve",
+        "text": "Support continuous improvement as your market and users change.",
+        "note": "Ongoing support"
+      }
+    },
+    "loop": "Continuous feedback: collaboration happens at every stage, not only at milestones."
+  },
+  "expertise": {
+    "kicker": "What we do",
+    "title": "Technology expertise, built around your needs.",
+    "intro": "We bring together software engineering, digital expertise and modern technologies to address different business challenges through practical and scalable solutions."
+  },
+  "banner": {
+    "title": "Let’s build something together.",
+    "text": "Tell us about your goals and challenges. We will start by understanding your business before proposing a technical approach.",
+    "primary": "Let's Collaborate",
+    "secondary": "Explore our work"
+  }
+}

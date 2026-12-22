@@ -1,0 +1,155 @@
+{
+  "metaTitle": "Terms of Use | [[siteName]]",
+  "metaDescription": "Read the terms governing your use of the [[siteName]] website, its content, and our services.",
+  "pageTitle": "Terms of Use",
+  "pageKicker": "Legal",
+  "pageIntro": "These terms govern your use of the [[siteName]] website. Please read them carefully before using the site.",
+  "lastUpdated": "Effective date: 01/01/2027",
+  "toc": "On this page",
+  "sections": {
+    "intro": "Introduction and Acceptance",
+    "purpose": "Website Purpose",
+    "services": "Our Services",
+    "contracts": "Client Contracts",
+    "ip": "Intellectual Property",
+    "portfolio": "Portfolio and Case Studies",
+    "articles": "Articles and Educational Content",
+    "acceptable": "Acceptable Use",
+    "thirdParty": "Third-Party Links",
+    "availability": "Availability and Changes",
+    "futureWorkspace": "Future Authenticated Client Space",
+    "confidentiality": "Confidentiality and Client Materials",
+    "liability": "Liability and Disclaimers",
+    "governing": "Governing Law and Disputes",
+    "changes": "Changes and Contact"
+  },
+  "intro": {
+    "title": "Introduction and Acceptance",
+    "p1": "[[siteName]] is a software engineering and digital services company. These Terms of Use govern your access to and use of the website located at {domain} (the Website).",
+    "p2": "By visiting and using the Website, you agree to these terms. If you do not agree, please do not use the Website.",
+    "p3": "These terms do not create a contract for the delivery of services. Actual service engagements are governed by separate written agreements. See Section 4 for more detail.",
+    "p4": "We may update these terms from time to time. The effective date shown on this page indicates when the current version was last revised. Continued use of the Website after a revision indicates your acceptance of the updated terms."
+  },
+  "purpose": {
+    "title": "Website Purpose",
+    "p1": "The Website provides information about [[siteName]], its services, the team, its approach to delivery, its portfolio of work, published articles and updates, and ways to get in touch.",
+    "p2": "The Website is a commercial presentation and lead-generation channel. It is not a platform for purchasing services directly. All service relationships are established through direct communication and separate agreements.",
+    "p3": "We publish articles and educational content to share knowledge and demonstrate our expertise. This content is provided for general informational purposes only and does not constitute professional advice."
+  },
+  "services": {
+    "title": "Our Services",
+    "p1": "[[siteName]] offers the following categories of services:",
+    "items": {
+      "0": "Software engineering and custom application development",
+      "1": "Website development",
+      "2": "Search engine optimisation (SEO)",
+      "3": "CMS-based website solutions",
+      "4": "SaaS application development",
+      "5": "AI agent development and workflow automation"
+    },
+    "p2": "Descriptions of services on the Website are provided for informational purposes. They describe our general capabilities and areas of expertise. They do not automatically constitute binding offers or commitments, and do not define the scope, pricing, or timeline of any specific engagement.",
+    "p3": "The specific scope, deliverables, timeline, pricing, and other terms of any engagement are agreed separately in a written service agreement."
+  },
+  "contracts": {
+    "title": "Client Contracts",
+    "p1": "When [[siteName]] agrees to deliver work for a client, the terms of that engagement are governed by a separate written agreement between the parties.",
+    "p2": "That agreement will define, among other things, the scope of work, deliverables, project timeline, fees and payment arrangements, intellectual property ownership, warranties (if any), and dispute resolution procedures.",
+    "p3": "Nothing on this Website creates an obligation on [[siteName]] to accept any particular engagement or to offer services on any specific terms.",
+    "p4": "If you have a question about engaging [[siteName]], please contact us through the Website."
+  },
+  "ip": {
+    "title": "Intellectual Property",
+    "introLabel": "Website content",
+    "p1": "The Website's design, layout, written content, graphics, code, and original publications are the intellectual property of [[siteName]] or its licensors, except where otherwise indicated.",
+    "p2": "You may view, download, and print materials from the Website for your personal, non-commercial use, provided you retain all copyright and other notices. You may not reproduce, distribute, modify, or use Website content for commercial purposes without our prior written permission.",
+    "clientLabel": "Client work and intellectual property",
+    "p3": "The intellectual property produced in the course of client engagements is governed by the applicable service agreement. [[siteName]] does not claim ownership over materials owned or provided by clients, or over intellectual property rights expressly assigned to clients under a contract.",
+    "thirdPartyLabel": "Third-party content",
+    "p4": "Some content on the Website may reference or display third-party trademarks, logos, brand names, or materials. Such references are for descriptive purposes only and do not imply any affiliation, endorsement, or ownership claim beyond what is stated."
+  },
+  "portfolio": {
+    "title": "Portfolio and Case Studies",
+    "p1": "The portfolio section of the Website displays examples of work undertaken by [[siteName]]. These may reference real clients, project names, or external websites.",
+    "p2": "Portfolio entries are shared with appropriate permission from the clients concerned. [[siteName]] does not claim ownership over client brands, logos, or any intellectual property belonging to those clients.",
+    "p3": "Descriptions of project outcomes are provided in good faith based on our experience of the engagement. They should not be read as guarantees of equivalent results for other clients or projects.",
+    "p4": "If you are a client and have a concern about how your project is described, please contact us."
+  },
+  "articles": {
+    "title": "Articles and Educational Content",
+    "p1": "[[siteName]] publishes articles, news, technical guides, and SEO-related content on the Website. This content is provided for general informational and educational purposes only.",
+    "p2": "While we aim to keep our published content accurate and up-to-date, we do not guarantee that it is complete, error-free, or current at all times. Technical topics evolve quickly, and published guidance may become outdated.",
+    "p3": "Nothing in our published articles constitutes professional legal, financial, technical, or business advice. For matters requiring professional advice, you should consult a qualified professional.",
+    "p4": "Published articles may contain links to external resources. [[siteName]] is not responsible for the content or availability of those resources."
+  },
+  "acceptable": {
+    "title": "Acceptable Use",
+    "p1": "By using the Website, you agree to use it only for lawful purposes and in a manner that does not infringe the rights of others.",
+    "prohibitedLabel": "Prohibited activities include:",
+    "prohibited": {
+      "0": "Attempting to gain unauthorised access to any part of the Website, its infrastructure, or any related systems",
+      "1": "Using the Website to distribute malicious code, viruses, or harmful content",
+      "2": "Engaging in any activity that interferes with the availability, security, or performance of the Website",
+      "3": "Submitting false, misleading, or fraudulent information through any Website form or channel",
+      "4": "Using the Website for any illegal, fraudulent, or harmful purpose",
+      "5": "Systematically extracting or scraping Website content by automated means without our prior written consent, to the extent prohibited by applicable law",
+      "6": "Impersonating [[siteName]], its team members, or any other person in connection with the Website"
+    },
+    "p2": "We reserve the right to investigate and take appropriate action in response to prohibited activity, including restricting access where necessary."
+  },
+  "thirdParty": {
+    "title": "Third-Party Links",
+    "p1": "The Website may contain links to external websites and resources operated by third parties. These links are provided for your convenience only.",
+    "p2": "[[siteName]] does not control, endorse, or accept responsibility for the content, privacy practices, or availability of any external website. When you follow a link to an external site, you leave the [[siteName]] Website.",
+    "p3": "Your use of any third-party website is governed by that site's terms and policies. We encourage you to review them."
+  },
+  "availability": {
+    "title": "Availability and Changes",
+    "p1": "We aim to keep the Website available and functional, but we cannot guarantee uninterrupted access. The Website may be temporarily unavailable due to maintenance, updates, technical issues, or circumstances beyond our control.",
+    "p2": "We reserve the right to modify, suspend, or discontinue any aspect of the Website at any time, with or without notice. This includes adding or removing content, features, and service descriptions.",
+    "p3": "[[siteName]] is not liable for any loss or inconvenience resulting from planned or unplanned interruptions to the Website."
+  },
+  "futureWorkspace": {
+    "title": "Future Authenticated Client Space",
+    "notice": "The features described in this section are planned for a future release. They are not currently available and no registration or account access exists at present.",
+    "p1": "[[siteName]] intends to launch an authenticated workspace for clients, through which they will be able to track project progress, review milestones, exchange messages with the team, share ideas and feedback, and access shared documents.",
+    "p2": "When this workspace is available, additional terms will govern its use. These will address, among other things:",
+    "futureItems": {
+      "0": "Account registration, credentials, and security obligations",
+      "1": "Authorised use and prohibitions within the workspace",
+      "2": "Handling of confidential project information and client-provided materials",
+      "3": "Ownership and use of documents, comments, and content shared within the workspace",
+      "4": "Collaboration guidelines and acceptable conduct",
+      "5": "Procedures for account suspension or termination"
+    },
+    "p3": "Nothing in these Terms of Use creates rights or obligations with respect to the future workspace. The applicable terms will be communicated when the workspace becomes available.",
+    "p4": "[[siteName]] will not use documents or other materials shared by clients in the workspace for purposes beyond the delivery of contracted services, except as required by law or as agreed separately."
+  },
+  "confidentiality": {
+    "title": "Confidentiality and Client Materials",
+    "p1": "The Website contains only publicly available information about [[siteName]] and its work. It does not display or provide access to confidential client information.",
+    "p2": "Where [[siteName]] engages with a client, any confidential information shared in the course of that engagement — including project briefs, technical documentation, business information, and other materials — is treated with professional discretion and subject to the confidentiality terms of the applicable service agreement.",
+    "p3": "[[siteName]] respects client ownership of their intellectual property and confidential materials. We do not use or disclose client confidential information except as necessary to deliver the agreed services or as required by law.",
+    "p4": "If you submit information to [[siteName]] through this Website — for example, through a contact form — that information will be handled in accordance with our Privacy Policy."
+  },
+  "liability": {
+    "title": "Liability and Disclaimers",
+    "p1": "The Website and its content are provided on an as-is and as-available basis, without warranties of any kind, express or implied, to the extent permitted by applicable law.",
+    "p2": "[[siteName]] does not warrant that the Website will be error-free, uninterrupted, secure, or that any defects will be corrected. We do not warrant the accuracy, completeness, or fitness for any particular purpose of any information on the Website.",
+    "p3": "To the extent permitted by applicable law, [[siteName]] will not be liable for any indirect, incidental, special, or consequential loss or damage arising from your use of, or inability to use, the Website.",
+    "p4": "Nothing in these terms excludes or limits liability for matters that cannot be excluded or limited under applicable law, including liability for fraud, death, or personal injury caused by negligence.",
+    "p5": "These limitations apply regardless of the form of action, whether in contract, tort, or otherwise."
+  },
+  "governing": {
+    "title": "Governing Law and Disputes",
+    "p1": "These Terms of Use are governed by applicable law, without prejudice to any mandatory consumer or data protection rights you may hold under the laws of your country of residence.",
+    "p2": "If a dispute arises from your use of the Website, we encourage you to contact us in the first instance to seek an amicable resolution.",
+    "p4": "Nothing in this section affects any mandatory rights you hold under the law of your habitual residence."
+  },
+  "changes": {
+    "title": "Changes and Contact",
+    "p1": "[[siteName]] may revise these Terms of Use at any time. The effective date shown at the top of this page reflects the most recent revision. We will take reasonable steps to notify users of material changes, such as by displaying a notice on the Website.",
+    "p2": "Continued use of the Website following any revision constitutes your acceptance of the updated terms.",
+    "p3": "If you have any questions about these terms or about the Website, please contact us:",
+    "contactLabel": "Contact:"
+  }
+}

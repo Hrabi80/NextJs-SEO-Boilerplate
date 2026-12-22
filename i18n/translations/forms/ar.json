@@ -1,0 +1,11 @@
+{
+  "requiredHint": "مطلوب",
+  "submitting": "جارٍ الإرسال…",
+  "errors": {
+    "required": "هذا الحقل مطلوب.",
+    "tooShort": "{count, plural, other {يجب ألا يقل عدد الأحرف عن {min}.}}",
+    "tooLong": "{count, plural, other {يجب ألا يزيد عدد الأحرف عن {max}.}}",
+    "invalid": "تحقق من هذه القيمة وحاول مرة أخرى.",
+    "invalidEmail": "أدخل عنوان بريد إلكتروني صالحًا، مثل ⁦name@example.com⁩."
+  }
+}

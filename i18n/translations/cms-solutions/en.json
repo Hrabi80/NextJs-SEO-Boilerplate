@@ -1,0 +1,392 @@
+{
+  "metaTitle": "Custom CMS Development & Headless CMS Solutions | [[siteName]]",
+  "metaDescription": "We design and develop custom and headless CMS solutions, including Payload CMS with Next.js, that give your team the freedom to publish, manage and grow your content.",
+  "hero": {
+    "kicker": "CMS development & content management",
+    "titleLine1": "Custom CMS Solutions",
+    "titleLine2": "Built Around Your Business",
+    "intro": "We design and develop content management systems that give your team the freedom to publish, manage and grow your digital presence. From custom websites to scalable headless CMS platforms, we build solutions around your content, workflows and business objectives.",
+    "primary": "Discuss your CMS project",
+    "secondary": "Explore our work",
+    "highlights": ["Editorial autonomy", "SEO-ready architecture", "Flexible and scalable development"],
+    "imageAlt": "Content workspace with a page editor next to a live website preview"
+  },
+  "team": {
+    "kicker": "Built for your team",
+    "title": "Your website should evolve with your business.",
+    "intro": [
+      "A website is not a finished product that remains unchanged after launch. Your services evolve, your content grows and your business discovers new opportunities.",
+      "We build CMS solutions that allow your team to make these changes independently, while maintaining a consistent design and reliable technical foundation."
+    ],
+    "features": {
+      "autonomy": {
+        "title": "Content autonomy",
+        "text": "Update pages, publish articles, manage services and create new content without relying on a developer for every change."
+      },
+      "consistency": {
+        "title": "Design consistency",
+        "text": "Use predefined, reusable content blocks that allow your team to create pages while preserving your brand identity."
+      },
+      "visibility": {
+        "title": "Search visibility",
+        "text": "Manage SEO metadata, page URLs, structured content and internal links through an editorial experience designed to support discoverability."
+      },
+      "flexibility": {
+        "title": "Long-term flexibility",
+        "text": "Build on a maintainable architecture that can accommodate new content, integrations and business requirements as your organization grows."
+      }
+    }
+  },
+  "services": {
+    "kicker": "Our expertise",
+    "title": "CMS development services for every stage of your business",
+    "intro": "Whether you are launching a new website, replacing an existing content management system or developing a more sophisticated digital platform, we help you choose and implement the architecture that fits your needs.",
+    "items": {
+      "custom": {
+        "title": "Custom CMS development",
+        "text": "Content management systems tailored to your business, with custom content structures, administration interfaces and editorial workflows."
+      },
+      "headless": {
+        "title": "Headless CMS development",
+        "text": "Flexible content platforms that separate content management from presentation, allowing you to deliver content across websites, applications and other digital channels."
+      },
+      "website": {
+        "title": "CMS website development",
+        "text": "Professional corporate websites, marketing platforms and content-driven experiences with integrated content management capabilities."
+      },
+      "migration": {
+        "title": "CMS migration and modernization",
+        "text": "Move from outdated content management systems or restrictive website builders to a more flexible and maintainable architecture."
+      },
+      "integrations": {
+        "title": "CMS integrations",
+        "text": "Connect your content management system with CRMs, analytics tools, business applications, external APIs and automated workflows."
+      },
+      "maintenance": {
+        "title": "CMS maintenance and evolution",
+        "text": "Keep your platform reliable and adaptable through technical updates, performance improvements and continuous feature development."
+      }
+    }
+  },
+  "everyday": {
+    "kicker": "Designed for everyday use",
+    "title": "Everything your team needs to manage content confidently",
+    "intro": "A powerful CMS should simplify the work of your team. We design the administration experience around the people who create, review and publish content.",
+    "imageAlt": "Content workspace listing pages with their publication status",
+    "groups": {
+      "content": {
+        "title": "Content management",
+        "points": [
+          "Custom content types and collections",
+          "Reusable page-building blocks",
+          "Rich text editing",
+          "Media and asset management",
+          "Structured content relationships"
+        ]
+      },
+      "editorial": {
+        "title": "Editorial workflows",
+        "points": [
+          "Draft and published content",
+          "Live content preview",
+          "Revision history",
+          "Scheduled publishing",
+          "Custom approval workflows when required"
+        ]
+      },
+      "admin": {
+        "title": "Administration and security",
+        "points": [
+          "Role-based access control",
+          "Granular user permissions",
+          "Authentication",
+          "Custom administrative interfaces",
+          "Data validation"
+        ]
+      },
+      "growth": {
+        "title": "Growth and integrations",
+        "points": [
+          "API-based content delivery",
+          "External service integrations",
+          "Content automation",
+          "Multi-channel publishing",
+          "Custom business functionality"
+        ]
+      }
+    },
+    "note": "Every capability is selected according to your actual requirements. We avoid introducing unnecessary complexity where a simpler solution is sufficient."
+  },
+  "architecture": {
+    "kicker": "Choosing the right architecture",
+    "title": "Traditional CMS or headless CMS?",
+    "intro": "There is no universal content management solution. The right architecture depends on how your business creates content, delivers digital experiences and expects its platform to evolve.",
+    "listTitle": "Best suited for:",
+    "options": {
+      "traditional": {
+        "title": "Traditional CMS",
+        "text": "Content management and website presentation are typically handled within the same system.",
+        "diagram": ["CMS + website"],
+        "points": [
+          "Standard content-driven websites",
+          "Straightforward publishing requirements",
+          "Teams seeking a familiar administration experience",
+          "Projects with limited integration requirements"
+        ]
+      },
+      "headless": {
+        "title": "Headless CMS",
+        "text": "Content is managed through a dedicated content layer and delivered to websites, applications or other interfaces through APIs.",
+        "diagram": ["CMS", "API", "Website / apps"],
+        "points": [
+          "Custom digital experiences",
+          "Multiple content delivery channels",
+          "Complex content structures",
+          "Independent frontend development",
+          "Advanced integrations and long-term scalability"
+        ]
+      }
+    },
+    "table": {
+      "caption": "Traditional and headless CMS comparison",
+      "columns": ["Consideration", "Traditional CMS", "Headless CMS"],
+      "rows": {
+        "architecture": {
+          "label": "Architecture",
+          "traditional": "Content and website in one system",
+          "headless": "Content layer and delivery via APIs"
+        },
+        "frontend": {
+          "label": "Frontend flexibility",
+          "traditional": "Themes and plugins",
+          "headless": "Independent frontend choices"
+        },
+        "editorial": {
+          "label": "Editorial experience",
+          "traditional": "Familiar, integrated workflows",
+          "headless": "Workflows tailored to content and channels"
+        },
+        "reuse": {
+          "label": "Content reuse",
+          "traditional": "Typically centered on one website",
+          "headless": "Structured content shared across channels"
+        },
+        "integrations": {
+          "label": "Integration capabilities",
+          "traditional": "Often through plugins or extensions",
+          "headless": "API-driven, with custom integration options"
+        },
+        "complexity": {
+          "label": "Technical complexity",
+          "traditional": "Often simpler for a standard site",
+          "headless": "More moving parts to design and maintain"
+        }
+      }
+    },
+    "note": "We evaluate your business requirements, content workflows and technical constraints together before recommending a CMS architecture. We choose technologies based on the needs of your project."
+  },
+  "payload": {
+    "cta": "Explore Payload CMS & Next.js",
+    "kicker": "Our technology expertise",
+    "title": "Modern content management with Payload CMS and Next.js",
+    "relatedLabel": "Explore the platform",
+    "articleLink": "Read our Payload CMS guide",
+    "intro": [
+      "For projects requiring greater flexibility, custom content structures and deeper technical control, we use Payload CMS with Next.js to build powerful, integrated digital platforms.",
+      "Payload is an open-source, TypeScript-based content management and backend framework that integrates natively with Next.js. It allows us to create a content administration experience adapted to your business while maintaining control over the application and its data."
+    ],
+    "flow": {
+      "admin": "Content administration",
+      "content": "Structured content and APIs",
+      "website": "Next.js website"
+    },
+    "features": {
+      "content": {
+        "title": "Built around your content",
+        "text": "Define content models, relationships and editorial rules that reflect how your organization actually works."
+      },
+      "integrated": {
+        "title": "An integrated development experience",
+        "text": "Connect the website, administration interface and backend functionality within a coherent technical architecture."
+      },
+      "openSource": {
+        "title": "Open-source foundation",
+        "text": "Maintain control over your code, data and deployment choices without depending entirely on a proprietary website builder."
+      },
+      "performance": {
+        "title": "Performance-oriented development",
+        "text": "Combine structured content with Next.js rendering, caching and optimization capabilities to support fast and discoverable digital experiences."
+      },
+      "flexible": {
+        "title": "Flexible by design",
+        "text": "Extend your platform with custom functionality, authentication, APIs and integrations as your requirements evolve."
+      }
+    }
+  },
+  "seo": {
+    "kicker": "Built for discoverability",
+    "title": "A CMS that supports your SEO strategy",
+    "intro": "Search visibility starts with a strong technical and editorial foundation. We develop SEO-friendly content management systems that give your team the tools to create, organize and optimize content without unnecessary technical barriers.",
+    "groups": {
+      "editorial": {
+        "title": "Editorial SEO controls",
+        "points": [
+          "Custom page titles and meta descriptions",
+          "Editable URL slugs",
+          "Social sharing metadata",
+          "Image alternative text",
+          "Canonical URL management"
+        ]
+      },
+      "technical": {
+        "title": "Technical SEO foundation",
+        "points": [
+          "Search-engine-friendly page rendering",
+          "XML sitemaps",
+          "Structured data integration",
+          "Redirect management",
+          "Indexing controls",
+          "Internal linking opportunities"
+        ]
+      },
+      "performance": {
+        "title": "Performance and accessibility",
+        "points": [
+          "Optimized image delivery",
+          "Efficient rendering and caching",
+          "Semantic page structures",
+          "Core Web Vitals considerations",
+          "Accessible content components"
+        ]
+      }
+    },
+    "card": {
+      "title": "Content for evolving search experiences",
+      "paragraphs": [
+        "Structured, clearly organized content helps search engines and AI-powered discovery systems interpret the information published on your website.",
+        "We design content models and page structures that support both human readers and machine-readable information."
+      ],
+      "link": "Explore our SEO services"
+    },
+    "note": "A CMS should give your team room to publish and optimize content as your SEO strategy evolves."
+  },
+  "experiences": {
+    "kicker": "Built around different business needs",
+    "title": "One approach, different content-driven experiences",
+    "intro": "From corporate communication to dynamic catalogs and editorial platforms, we develop CMS solutions adapted to the way your organization creates and delivers information.",
+    "relatedLabel": "Related expertise",
+    "relatedWeb": "Web development",
+    "relatedAi": "AI automation",
+    "items": {
+      "corporate": {
+        "title": "Corporate and B2B websites",
+        "text": "Manage services, company information, case studies, industry pages and business resources from a structured administration interface."
+      },
+      "marketing": {
+        "title": "Marketing and lead generation websites",
+        "text": "Publish campaign pages, landing pages, conversion-oriented content and educational resources with reusable content blocks."
+      },
+      "catalogs": {
+        "title": "Catalogs and listing platforms",
+        "text": "Organize products, vehicles, services or other dynamic listings using custom fields, categories and content relationships."
+      },
+      "editorial": {
+        "title": "Editorial and resource platforms",
+        "text": "Manage articles, authors, categories, guides, publications and knowledge resources through dedicated editorial workflows."
+      },
+      "platforms": {
+        "title": "Digital platforms and applications",
+        "text": "Integrate content management into customer-facing applications, portals and digital platforms requiring custom business functionality."
+      },
+      "multichannel": {
+        "title": "Multi-channel content platforms",
+        "text": "Centralize structured content and make it available to different digital interfaces through a shared content architecture."
+      }
+    }
+  },
+  "work": {
+    "kicker": "Selected work",
+    "title": "CMS solutions in practice",
+    "intro": "Explore how we adapt content management to different industries, content requirements and business objectives.",
+    "viewAll": "Explore all projects",
+    "projects": {}
+  },
+  "migration": {
+    "kicker": "Moving forward without starting over",
+    "title": "Outgrown your current CMS?",
+    "intro": [
+      "Your current content management system may have supported your business at an earlier stage. As your content, integrations and technical requirements grow, its limitations can become increasingly difficult to manage.",
+      "We help you transition to a more suitable CMS while preserving the value of your existing website and content."
+    ],
+    "cta": "Discuss your CMS migration",
+    "flow": ["Existing platform", "Map and migrate", "Modern CMS"],
+    "considerations": {
+      "title": "What we consider during a CMS migration",
+      "points": [
+        "Existing content and data structures",
+        "Content export and transformation",
+        "URL preservation and redirect mapping",
+        "Existing SEO metadata",
+        "Media and asset migration",
+        "Business integrations",
+        "Editorial workflows",
+        "Testing and deployment planning"
+      ]
+    },
+    "scenarios": {
+      "title": "Potential migration scenarios",
+      "points": [
+        "WordPress to a custom headless CMS",
+        "Legacy CMS modernization",
+        "Website builder to a custom-developed platform",
+        "Existing headless CMS migration",
+        "Static websites to editable content platforms"
+      ]
+    },
+    "note": "Our objective is to improve the way your website is managed, maintained and evolved."
+  },
+  "process": {
+    "kicker": "How we work",
+    "title": "A content management system we build together",
+    "intro": [
+      "Your CMS should reflect how your organization works, not force your team to adapt to unnecessary technical constraints.",
+      "We work collaboratively with you throughout the project, from understanding your content and business requirements to making technical decisions and supporting your team after launch."
+    ],
+    "steps": {
+      "understand": {
+        "title": "Understand your needs",
+        "text": "We explore your business, existing content, editorial workflows, technical constraints and future objectives."
+      },
+      "design": {
+        "title": "Design the content architecture",
+        "text": "Together, we define the content models, reusable components, user permissions and administration experience."
+      },
+      "build": {
+        "title": "Build and integrate",
+        "text": "We develop the CMS and website, connect the required integrations and progressively validate the solution with your team."
+      },
+      "launch": {
+        "title": "Launch and transfer knowledge",
+        "text": "We prepare the platform for production and help your team understand how to manage content independently."
+      },
+      "support": {
+        "title": "Support and evolve",
+        "text": "We remain available to improve the solution, address new requirements and support the long-term evolution of your digital platform."
+      }
+    },
+    "note": "From the first conversation to future improvements, the project remains a shared process."
+  },
+  "faq": {
+    "kicker": "Common questions",
+    "title": "Frequently asked questions about CMS development",
+    "items": {}
+  },
+  "cta": {
+    "kicker": "Let's build together",
+    "title": "Build a CMS that works the way your business does.",
+    "text": "Whether you are creating a new website or modernizing an existing platform, we can help you define the right content architecture and build a solution that supports your team today and your business tomorrow.",
+    "primary": "Discuss your project",
+    "secondary": "Explore our work",
+    "note": "A collaborative conversation about your needs, your content and what's next."
+  }
+}

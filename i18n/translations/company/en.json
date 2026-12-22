@@ -1,0 +1,73 @@
+{
+  "actions": {
+    "contact": "Let's Collaborate",
+    "work": "Explore our work"
+  },
+  "serviceListTitle": "Services we provide",
+  "pages": {
+    "services": {
+      "metaTitle": "Services | [[siteName]]",
+      "metaDescription": "Custom software, web development, SEO, CMS, SaaS and AI automation shaped around your business needs.",
+      "title": "Technology shaped around your business.",
+      "intro": "We help startups, SMEs and established businesses in Tunisia and internationally plan, build and improve useful digital products.",
+      "sections": [
+        {
+          "title": "Understand the need",
+          "text": "We begin with your goals, users and current ways of working. That context helps us recommend a practical scope and the right technical approach."
+        },
+        {
+          "title": "Build for real use",
+          "text": "Our work includes custom software, web development, CMS websites, SaaS products, technical SEO and AI automation. We focus on fit, accessibility, performance and maintainable foundations."
+        },
+        {
+          "title": "Keep improving",
+          "text": "After launch, we can continue with maintenance, support and considered improvements as your needs change."
+        }
+      ]
+    },
+    "process": {
+      "metaTitle": "Our Process | [[siteName]]",
+      "metaDescription": "A collaborative process that moves from understanding business needs to delivery and ongoing improvement.",
+      "title": "A clear path from a need to a working solution.",
+      "intro": "The right process depends on the project. We keep the work visible, decisions shared and technical choices connected to your business goals.",
+      "sections": [
+        {
+          "title": "1. Understand",
+          "text": "We discuss your objectives, users, existing tools and constraints, then clarify what a useful outcome looks like."
+        },
+        {
+          "title": "2. Shape the approach",
+          "text": "Together we define a suitable scope, priorities and delivery plan. We explain options and trade-offs before work begins."
+        },
+        {
+          "title": "3. Design and build",
+          "text": "We develop in manageable steps, sharing progress and gathering feedback so the solution stays aligned with your needs."
+        },
+        {
+          "title": "4. Support and improve",
+          "text": "We prepare for launch and can continue with maintenance, support and improvements over time."
+        }
+      ]
+    },
+    "contact": {
+      "metaTitle": "Let's Collaborate | [[siteName]]",
+      "metaDescription": "Tell [[siteName]] about your software, web, SEO or automation needs and start a conversation."
+    },
+    "careers": {
+      "metaTitle": "Careers | [[siteName]]",
+      "metaDescription": "Learn about working with [[siteName]], a collaborative software and web engineering studio.",
+      "title": "Thoughtful work, built together.",
+      "intro": "We value curiosity, clear communication and care for the quality and longevity of the work we do with clients.",
+      "sections": [
+        {
+          "title": "How we work",
+          "text": "Our work is collaborative: understand the problem, make decisions transparently and build solutions people can maintain."
+        },
+        {
+          "title": "Current opportunities",
+          "text": "There are no open roles listed on this page at the moment. We do not publish speculative openings; this page will be updated when a role is available."
+        }
+      ]
+    }
+  }
+}

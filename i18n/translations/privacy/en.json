@@ -1,0 +1,240 @@
+{
+  "metaTitle": "Privacy Policy | [[siteName]]",
+  "metaDescription": "Learn how [[siteName]] collects, uses, and protects personal information when you visit our website or contact us.",
+  "pageTitle": "Privacy Policy",
+  "pageKicker": "Legal",
+  "pageIntro": "This policy explains how [[siteName]] handles personal information collected through this website. We encourage you to read it carefully.",
+  "lastUpdated": "Effective date: 01/01/2027",
+  "toc": "On this page",
+  "sections": {
+    "intro": "Introduction",
+    "controller": "Data Controller and Contact",
+    "collected": "Personal Information We Collect",
+    "purposes": "Purposes and Legal Bases",
+    "cookies": "Cookies and Tracking Technologies",
+    "sharing": "Data Sharing and Service Providers",
+    "transfers": "International Data Transfers",
+    "retention": "Data Retention",
+    "security": "Data Security",
+    "rights": "Your Rights",
+    "thirdParty": "Third-Party Websites",
+    "futureWorkspace": "Future Client Workspace",
+    "updates": "Updates to This Policy"
+  },
+  "intro": {
+    "title": "Introduction",
+    "p1": "[[siteName]] is a software engineering and digital services company. We provide services including software development, web development, SEO, CMS solutions, SaaS application development, and AI agent development.",
+    "p2": "This Privacy Policy describes how we collect, use, store, and protect personal information when you visit our website at {domain}, contact us through the site, or interact with our content.",
+    "p3": "This policy applies to our current website, which serves as a company presentation, service showcase, portfolio, and contact channel. It does not describe a future authenticated client workspace, which is not yet operational. Where that future workspace is discussed, it is clearly identified as planned functionality.",
+    "p4": "By using this website, you acknowledge that you have read this policy. If you have questions, please contact us using the details provided in Section 2."
+  },
+  "controller": {
+    "title": "Data Controller and Contact",
+    "p1": "The company responsible for processing your personal data in connection with this website is:",
+    "entityLabel": "Legal entity:",
+    "entityValue": "[[siteName]]",
+    "addressLabel": "Registered address:",
+    "emailLabel": "Privacy contact:",
+    "p2": "If you have questions about how we handle your personal information, or if you wish to exercise a right described in Section 10, please contact us at the address or email above.",
+    "p3": "[[siteName]] operates subject to applicable personal data protection law, overseen by the Instance Nationale de Protection des Données Personnelles (INPDP). Where [[siteName]] provides services to individuals in the European Economic Area, additional protections under the General Data Protection Regulation (GDPR) may also be relevant."
+  },
+  "collected": {
+    "title": "Personal Information We Collect",
+    "currentLabel": "Information currently collected",
+    "current": {
+      "0": "Name and professional contact details provided voluntarily through our contact form",
+      "1": "Email address and telephone number when submitted by you",
+      "2": "Company name and description of project inquiries you choose to share",
+      "3": "The content of messages you send us",
+      "4": "Technical information such as IP addresses and security-related access logs generated automatically when you visit the website",
+      "5": "Preference information related to language selection stored locally in your browser",
+      "6": "Analytics information if applicable analytics tools are confirmed as active — see Section 5 for details"
+    },
+    "futureLabel": "Information that will be collected in the future client workspace (not yet available)",
+    "futureIntro": "When the authenticated client workspace is launched, we anticipate collecting additional categories of information. These are described here for transparency but are not currently collected:",
+    "future": {
+      "0": "Account credentials and profile information",
+      "1": "Project discussions, messages, and feedback shared within the workspace",
+      "2": "Comments and collaborative notes",
+      "3": "Documents and files uploaded by clients",
+      "4": "Dashboard activity records and project milestone data",
+      "5": "Usage logs within the client workspace"
+    }
+  },
+  "purposes": {
+    "title": "Purposes and Legal Bases",
+    "intro": "We use personal information only for the purposes described below. Where applicable, we identify the legal basis under which we process that information.",
+    "items": {
+      "0": {
+        "purpose": "Responding to your inquiries and communicating with you",
+        "detail": "When you send us a message through the contact form, we use your contact details and the content of your message to respond. Legal basis: legitimate interests in managing our business communications and, where applicable, steps taken prior to entering a contract."
+      },
+      "1": {
+        "purpose": "Delivering contracted services",
+        "detail": "Where you become a client, we use the information you provide to perform our obligations under the relevant service agreement. Legal basis: performance of a contract."
+      },
+      "2": {
+        "purpose": "Operating and securing the website",
+        "detail": "We process technical information including IP addresses and access logs to maintain website security, detect and investigate potential abuse, and ensure operational continuity. Legal basis: legitimate interests in protecting our website and users."
+      },
+      "3": {
+        "purpose": "Improving website functionality",
+        "detail": "We may use aggregated or anonymised information to understand how the website is used and to improve it. Legal basis: legitimate interests in improving our services."
+      },
+      "4": {
+        "purpose": "Analytics, where enabled",
+        "detail": "If analytics tools are active, we may process certain usage data to understand traffic and improve content. Legal basis: consent where required by applicable law, or legitimate interests where analytics are configured to avoid personal identification."
+      },
+      "5": {
+        "purpose": "Managing cookie preferences",
+        "detail": "We store your preference choices to avoid re-asking each visit. Legal basis: legitimate interests in respecting your choices."
+      },
+      "6": {
+        "purpose": "Complying with legal obligations",
+        "detail": "We may process or retain information where required by applicable Tunisian law or other mandatory legal requirements. Legal basis: compliance with a legal obligation."
+      }
+    }
+  },
+  "cookies": {
+    "title": "Cookies and Tracking Technologies",
+    "p1": "This website uses a first-party language preference cookie when you explicitly switch languages. The consent panel records your choice. No analytics or marketing tracking cookies or providers are active.",
+    "categoriesLabel": "Cookie categories",
+    "categories": {
+      "0": {
+        "name": "Language preference cookie",
+        "detail": "The next-intl NEXT_LOCALE cookie remembers a language you explicitly select in the language switcher for up to one year. It is set by that action independently of the cookie consent choice. The URL determines the language of the current page."
+      },
+      "1": {
+        "name": "Consent management cookie",
+        "detail": "The first-party cs_cookie_consent cookie stores your accept, reject, or saved preference choice for 180 days. It is written only after you make a choice in the consent panel. You can reopen Cookie Settings in the footer to change or withdraw optional preferences."
+      },
+      "2": {
+        "name": "Analytics cookies",
+        "detail": "No analytics provider or analytics cookie is currently active."
+      },
+      "3": {
+        "name": "Marketing and advertising cookies",
+        "detail": "No marketing or advertising provider or cookie is currently active on this website."
+      }
+    },
+    "consentLabel": "Cookie consent and preferences",
+    "p2": "The consent panel lets you accept or reject optional cookie categories and save preferences. Necessary storage is always enabled. No analytics or marketing providers are currently active, and the language preference cookie is set only when you explicitly switch languages.",
+    "p3": "You can change or withdraw your optional preferences at any time using Cookie Settings in the footer. You can also block or delete cookies in your browser; doing so may affect some site features."
+  },
+  "sharing": {
+    "title": "Data Sharing and Service Providers",
+    "p1": "We do not sell personal information. We share information only as described below.",
+    "recipientsLabel": "Categories of recipients",
+    "recipients": {
+      "0": {
+        "name": "Hosting and infrastructure providers",
+        "detail": "Our website is hosted on third-party infrastructure. The hosting provider may process technical data including access logs as a necessary part of providing the service."
+      },
+      "1": {
+        "name": "Email and communication services",
+        "detail": "We use third-party email services to manage and respond to inquiries. Contact details and message content submitted through our form are processed by these services."
+      },
+      "2": {
+        "name": "Analytics providers",
+        "detail": "Where analytics tools are active, the relevant provider processes usage data on our behalf."
+      },
+      "3": {
+        "name": "Authorised staff and contractors",
+        "detail": "Only [[siteName]] team members and authorised contractors with a legitimate need to access your information will do so. Access is controlled and limited to what is necessary."
+      },
+      "4": {
+        "name": "Security and technical service providers",
+        "detail": "We may use third-party services to monitor, protect, and maintain our infrastructure."
+      },
+      "5": {
+        "name": "Subcontractors engaged to deliver client services",
+        "detail": "In connection with contracted client projects, we may engage specialist subcontractors. Where this involves personal data, we ensure appropriate data processing terms are in place."
+      }
+    },
+    "p2": "We require all service providers acting as data processors to handle personal information securely and only as instructed. We do not authorise them to use your information for their own purposes.",
+    "p3": "We may disclose personal information if required to do so by applicable law, court order, or regulatory authority."
+  },
+  "transfers": {
+    "title": "International Data Transfers",
+    "p1": "Some of the infrastructure and service providers we use may be located outside our home country, including in European Union member states or other countries.",
+    "p2": "Applicable data protection law restricts the transfer of personal data to countries that do not provide an adequate level of protection unless specific conditions are met. Where we transfer data internationally, we endeavour to do so in compliance with these requirements.",
+    "p4": "If you are in the European Economic Area, relevant safeguards under the GDPR may also apply depending on the nature of your interaction with [[siteName]]."
+  },
+  "retention": {
+    "title": "Data Retention",
+    "p1": "We retain personal information only for as long as necessary to fulfil the purpose for which it was collected, or as required by law.",
+    "itemsLabel": "Retention principles by category",
+    "items": {
+      "0": {
+        "category": "Contact inquiries",
+        "detail": "Messages submitted through the contact form are retained for a period sufficient to manage the inquiry and any resulting business relationship."
+      },
+      "1": {
+        "category": "Business communications",
+        "detail": "Email and other correspondence with clients and prospective clients is retained for the duration of the business relationship and for a reasonable period thereafter to handle any follow-up needs or disputes."
+      },
+      "2": {
+        "category": "Technical and security logs",
+        "detail": "Server access logs and security-related records are retained for a limited period consistent with operational and security needs."
+      },
+      "3": {
+        "category": "Cookie and preference data",
+        "detail": "Language and preference data stored in your browser remains until you clear it or it expires according to the cookie configuration."
+      },
+      "4": {
+        "category": "Client records (future workspace)",
+        "detail": "Once the client workspace is available, project data, discussions, and uploaded documents will be retained for the duration of the engagement and subject to terms agreed at that time."
+      }
+    },
+    "p2": "When information is no longer needed, we take reasonable steps to delete or anonymise it."
+  },
+  "security": {
+    "title": "Data Security",
+    "p1": "We apply reasonable administrative and technical measures to protect personal information against unauthorised access, disclosure, alteration, or loss.",
+    "measuresLabel": "These measures include, among others:",
+    "measures": {
+      "0": "Restricting access to personal information to authorised team members who need it to do their work",
+      "1": "Using secure communication protocols for data transmission",
+      "2": "Applying access controls and authentication requirements to systems that hold personal data",
+      "3": "Handling client information with confidentiality and professional discretion",
+      "4": "Reviewing security practices as the website and services evolve"
+    },
+    "p2": "No transmission of data over the internet and no system of storage can be guaranteed completely secure. We cannot provide an absolute guarantee of security, but we take the protection of your information seriously."
+  },
+  "rights": {
+    "title": "Your Rights",
+    "p1": "Depending on your location and the applicable law, you may have certain rights in relation to your personal information. Under applicable data protection law, individuals generally have the right to access, correct, and in some circumstances object to or request deletion of their personal data.",
+    "p2": "If you are in the European Economic Area, the GDPR may provide additional rights, including the right to data portability, the right to restrict processing, and the right to withdraw consent where processing is based on consent.",
+    "rightsLabel": "Rights that may apply include:",
+    "rightItems": {
+      "0": "The right to know whether we hold personal information about you and to receive a copy",
+      "1": "The right to have inaccurate information corrected",
+      "2": "The right to request deletion of your information, subject to applicable legal obligations",
+      "3": "The right to object to processing based on legitimate interests",
+      "4": "The right to withdraw consent at any time where processing relies on consent",
+      "5": "The right to lodge a complaint with the INPDP (Instance Nationale de Protection des Données Personnelles) or with the relevant supervisory authority in your country"
+    },
+    "p3": "To exercise any of these rights, please contact us at the email address provided in Section 2. We will respond within a reasonable period consistent with applicable law. We may need to verify your identity before we can process a request.",
+    "p4": "Not all rights apply in every situation, and we may in some cases be entitled to decline a request where the law permits."
+  },
+  "thirdParty": {
+    "title": "Third-Party Websites",
+    "p1": "Our website, articles, and portfolio pages may contain links to external websites and services operated by third parties. These links are provided for your convenience.",
+    "p2": "[[siteName]] does not control, and is not responsible for, the privacy practices or content of third-party websites. When you follow a link to an external site, you leave our website and your use of that site is governed by its own terms and privacy policy.",
+    "p3": "We encourage you to review the privacy policies of any third-party sites you visit."
+  },
+  "futureWorkspace": {
+    "title": "Future Client Workspace",
+    "notice": "The features described in this section are planned for a future release and are not currently available.",
+    "p1": "[[siteName]] intends to offer an authenticated client workspace where clients can track project progress, review milestones, exchange messages with our team, share ideas and feedback, and access documents.",
+    "p2": "When this workspace is launched, we anticipate that it will involve the collection and processing of additional categories of personal information, including account credentials, project discussions, documents uploaded by clients, dashboard activity records, and collaboration data.",
+    "p3": "Before the client workspace becomes available, this Privacy Policy will be reviewed and updated to describe how that information will be collected, used, stored, and shared. Clients will be provided with any necessary notices at that time.",
+    "p4": "If you have questions about our plans, please contact us using the details in Section 2."
+  },
+  "updates": {
+    "title": "Updates to This Policy",
+    "p1": "We may update this Privacy Policy from time to time to reflect changes in our services, legal requirements, or data practices.",
+    "p2": "The effective date at the top of this page indicates when the current version was last revised. Where changes are material, we will take reasonable steps to inform you, such as by displaying a notice on the website.",
+    "p3": "We encourage you to review this policy periodically. Continued use of the website after a revision constitutes your acknowledgement of the updated policy."
+  }
+}

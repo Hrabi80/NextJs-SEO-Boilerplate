@@ -1,0 +1,8 @@
+{
+  "label": "Erreur inattendue",
+  "title": "Une erreur s'est produite.",
+  "description": "Nous ne pouvons pas afficher cette page pour le moment. Veuillez réessayer ou revenir à la page d'accueil.",
+  "retry": "Réessayer",
+  "backHome": "Retour à l'accueil",
+  "actions": "Options de récupération"
+}

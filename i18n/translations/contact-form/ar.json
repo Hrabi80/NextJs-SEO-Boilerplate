@@ -1,0 +1,13 @@
+{
+  "name": "الاسم الكامل",
+  "email": "البريد الإلكتروني",
+  "company": "الشركة",
+  "companyHint": "اختياري.",
+  "message": "كيف يمكننا مساعدتك؟",
+  "messageHint": "حدّثنا عن أهدافك وجدولك الزمني وأي سياق مفيد.",
+  "submit": "إرسال الرسالة",
+  "namePlaceholder": "اسمك الكامل",
+  "emailPlaceholder": "name@company.com",
+  "companyPlaceholder": "شركتك أو مؤسستك",
+  "messagePlaceholder": "الأهداف، التحديات الحالية، الجدول الزمني، روابط…"
+}

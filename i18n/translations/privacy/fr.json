@@ -1,0 +1,240 @@
+{
+  "metaTitle": "Politique de confidentialité | [[siteName]]",
+  "metaDescription": "Découvrez comment [[siteName]] collecte, utilise et protège vos informations personnelles lorsque vous visitez notre site ou nous contactez.",
+  "pageTitle": "Politique de confidentialité",
+  "pageKicker": "Mentions légales",
+  "pageIntro": "Cette politique explique comment [[siteName]] traite les informations personnelles collectées via ce site. Nous vous invitons à la lire attentivement.",
+  "lastUpdated": "Date d'entrée en vigueur : 01/01/2027",
+  "toc": "Sur cette page",
+  "sections": {
+    "intro": "Introduction",
+    "controller": "Responsable du traitement et contact",
+    "collected": "Informations personnelles collectées",
+    "purposes": "Finalités et bases légales",
+    "cookies": "Cookies et technologies de suivi",
+    "sharing": "Partage des données et prestataires",
+    "transfers": "Transferts internationaux de données",
+    "retention": "Conservation des données",
+    "security": "Sécurité des données",
+    "rights": "Vos droits",
+    "thirdParty": "Sites tiers",
+    "futureWorkspace": "Espace client futur",
+    "updates": "Mises à jour de cette politique"
+  },
+  "intro": {
+    "title": "Introduction",
+    "p1": "[[siteName]] est une société d'ingénierie logicielle et de services numériques. Nous proposons des services de développement logiciel, de développement web, de référencement (SEO), de solutions CMS, de développement d'applications SaaS et de développement d'agents IA.",
+    "p2": "Cette politique de confidentialité décrit comment nous collectons, utilisons, conservons et protégeons les informations personnelles lorsque vous visitez notre site {domain}, nous contactez via le site, ou interagissez avec nos contenus.",
+    "p3": "Cette politique s'applique à notre site actuel, qui sert de présentation de l'entreprise, de vitrine de services, de portfolio et de canal de contact. Elle ne décrit pas un futur espace client authentifié, qui n'est pas encore opérationnel. Lorsque cet espace futur est mentionné, il est clairement identifié comme fonctionnalité planifiée.",
+    "p4": "En utilisant ce site, vous reconnaissez avoir pris connaissance de cette politique. Si vous avez des questions, veuillez nous contacter via les coordonnées indiquées à la section 2."
+  },
+  "controller": {
+    "title": "Responsable du traitement et contact",
+    "p1": "La société responsable du traitement de vos données personnelles en lien avec ce site est :",
+    "entityLabel": "Dénomination sociale :",
+    "entityValue": "[[siteName]]",
+    "addressLabel": "Adresse du siège :",
+    "emailLabel": "Contact données personnelles :",
+    "p2": "Pour toute question concernant le traitement de vos informations personnelles, ou pour exercer un droit décrit à la section 10, veuillez nous contacter à l'adresse postale ou électronique ci-dessus.",
+    "p3": "[[siteName]] opère conformément aux lois applicables en matière de protection des données personnelles, sous le contrôle de l'Instance Nationale de Protection des Données Personnelles (INPDP). Lorsque [[siteName]] fournit des services à des personnes situées dans l'Espace économique européen, le Règlement général sur la protection des données (RGPD) peut également s'appliquer."
+  },
+  "collected": {
+    "title": "Informations personnelles collectées",
+    "currentLabel": "Informations collectées actuellement",
+    "current": {
+      "0": "Nom et coordonnées professionnelles fournis volontairement via notre formulaire de contact",
+      "1": "Adresse électronique et numéro de téléphone lorsque vous les renseignez",
+      "2": "Nom de l'entreprise et description du projet que vous choisissez de partager",
+      "3": "Contenu des messages que vous nous envoyez",
+      "4": "Informations techniques telles que les adresses IP et les journaux d'accès liés à la sécurité, générés automatiquement lors de votre visite",
+      "5": "Informations de préférence relatives à la sélection de la langue, stockées localement dans votre navigateur",
+      "6": "Données d'analyse si des outils d'analyse confirmés sont actifs — voir la section 5 pour plus de détails"
+    },
+    "futureLabel": "Informations collectées dans le futur espace client (non encore disponible)",
+    "futureIntro": "Lors du lancement de l'espace client authentifié, nous prévoyons de collecter des catégories supplémentaires d'informations. Celles-ci sont décrites ici par souci de transparence, mais ne sont pas collectées actuellement :",
+    "future": {
+      "0": "Identifiants de compte et informations de profil",
+      "1": "Discussions de projet, messages et retours partagés dans l'espace de travail",
+      "2": "Commentaires et notes collaboratives",
+      "3": "Documents et fichiers téléversés par les clients",
+      "4": "Enregistrements d'activité du tableau de bord et données de suivi des jalons",
+      "5": "Journaux d'utilisation au sein de l'espace client"
+    }
+  },
+  "purposes": {
+    "title": "Finalités et bases légales",
+    "intro": "Nous utilisons les informations personnelles uniquement aux fins décrites ci-dessous. Lorsque cela est applicable, nous identifions la base légale sur laquelle repose ce traitement.",
+    "items": {
+      "0": {
+        "purpose": "Répondre à vos demandes et communiquer avec vous",
+        "detail": "Lorsque vous nous envoyez un message via le formulaire de contact, nous utilisons vos coordonnées et le contenu de votre message pour vous répondre. Base légale : intérêts légitimes dans la gestion de nos communications commerciales et, le cas échéant, mesures précontractuelles."
+      },
+      "1": {
+        "purpose": "Exécuter les prestations contractuelles",
+        "detail": "Lorsque vous devenez client, nous utilisons les informations que vous fournissez pour remplir nos obligations au titre du contrat de service applicable. Base légale : exécution d'un contrat."
+      },
+      "2": {
+        "purpose": "Exploiter et sécuriser le site",
+        "detail": "Nous traitons des informations techniques, notamment les adresses IP et les journaux d'accès, afin d'assurer la sécurité du site, de détecter et d'investiguer les abus éventuels, et d'assurer la continuité opérationnelle. Base légale : intérêts légitimes dans la protection de notre site et de nos utilisateurs."
+      },
+      "3": {
+        "purpose": "Améliorer les fonctionnalités du site",
+        "detail": "Nous pouvons utiliser des informations agrégées ou anonymisées pour comprendre comment le site est utilisé et l'améliorer. Base légale : intérêts légitimes dans l'amélioration de nos services."
+      },
+      "4": {
+        "purpose": "Analyses statistiques, si activées",
+        "detail": "Si des outils d'analyse sont actifs, nous pouvons traiter certaines données d'utilisation pour comprendre le trafic et améliorer nos contenus. Base légale : consentement lorsque requis par la loi applicable, ou intérêts légitimes lorsque l'outil est configuré pour éviter l'identification personnelle."
+      },
+      "5": {
+        "purpose": "Gérer vos préférences de cookies",
+        "detail": "Nous enregistrons vos choix de préférences pour éviter de vous les redemander à chaque visite. Base légale : intérêts légitimes dans le respect de vos choix."
+      },
+      "6": {
+        "purpose": "Respecter nos obligations légales",
+        "detail": "Nous pouvons traiter ou conserver des informations lorsque la loi tunisienne applicable ou d'autres obligations légales l'exigent. Base légale : respect d'une obligation légale."
+      }
+    }
+  },
+  "cookies": {
+    "title": "Cookies et technologies de suivi",
+    "p1": "Ce site utilise un cookie propriétaire de préférence linguistique lorsque vous changez explicitement de langue. Le panneau de consentement mémorise votre choix. Aucun prestataire ni cookie de suivi analytique ou marketing n’est actif.",
+    "categoriesLabel": "Catégories de cookies",
+    "categories": {
+      "0": {
+        "name": "Cookie de préférence linguistique",
+        "detail": "Le cookie NEXT_LOCALE de next-intl mémorise pendant un an au maximum la langue choisie explicitement dans le sélecteur. Il est défini par cette action indépendamment du choix de consentement. L’URL détermine la langue de la page affichée."
+      },
+      "1": {
+        "name": "Cookie de gestion du consentement",
+        "detail": "Le cookie propriétaire cs_cookie_consent enregistre votre acceptation, votre refus ou vos préférences pendant 180 jours. Il est créé uniquement après votre choix dans le panneau. Vous pouvez rouvrir les paramètres des cookies dans le pied de page pour modifier ou retirer vos préférences facultatives."
+      },
+      "2": {
+        "name": "Cookies d'analyse",
+        "detail": "Aucun prestataire ni cookie d’analyse n’est actuellement actif."
+      },
+      "3": {
+        "name": "Cookies marketing et publicitaires",
+        "detail": "Aucun prestataire ni cookie de suivi marketing ou publicitaire n’est actuellement actif sur ce site."
+      }
+    },
+    "consentLabel": "Consentement aux cookies et préférences",
+    "p2": "Le panneau vous permet d’accepter ou de refuser les catégories facultatives et d’enregistrer vos préférences. Le stockage nécessaire est toujours activé. Aucun prestataire d’analyse ou de marketing n’est actif et le cookie linguistique n’est créé que lorsque vous changez explicitement de langue.",
+    "p3": "Vous pouvez modifier ou retirer vos préférences facultatives à tout moment via les paramètres des cookies dans le pied de page. Vous pouvez aussi bloquer ou supprimer les cookies dans votre navigateur, ce qui peut affecter certaines fonctionnalités du site."
+  },
+  "sharing": {
+    "title": "Partage des données et prestataires",
+    "p1": "Nous ne vendons pas d'informations personnelles. Nous partageons des informations uniquement dans les conditions décrites ci-dessous.",
+    "recipientsLabel": "Catégories de destinataires",
+    "recipients": {
+      "0": {
+        "name": "Hébergeurs et prestataires d'infrastructure",
+        "detail": "Notre site est hébergé sur une infrastructure tierce. L'hébergeur peut traiter des données techniques, notamment les journaux d'accès, dans le cadre de la fourniture de ce service."
+      },
+      "1": {
+        "name": "Services de messagerie et de communication",
+        "detail": "Nous utilisons des services de messagerie tiers pour gérer et traiter les demandes. Les coordonnées et le contenu des messages soumis via notre formulaire sont traités par ces services."
+      },
+      "2": {
+        "name": "Prestataires d'analyse",
+        "detail": "Lorsque des outils d'analyse sont actifs, le prestataire concerné traite les données d'utilisation en notre nom."
+      },
+      "3": {
+        "name": "Personnel autorisé et sous-traitants",
+        "detail": "Seuls les membres de l'équipe [[siteName]] et les sous-traitants habilités ayant un besoin légitime d'accéder à vos informations le font. L'accès est contrôlé et limité au strict nécessaire."
+      },
+      "4": {
+        "name": "Prestataires de sécurité et de services techniques",
+        "detail": "Nous pouvons recourir à des services tiers pour surveiller, protéger et maintenir notre infrastructure."
+      },
+      "5": {
+        "name": "Sous-traitants impliqués dans la réalisation des prestations",
+        "detail": "Dans le cadre de projets clients, nous pouvons faire appel à des sous-traitants spécialisés. Lorsque cela implique des données personnelles, nous nous assurons que des clauses contractuelles de traitement appropriées sont en place."
+      }
+    },
+    "p2": "Nous exigeons de tous les prestataires agissant en tant que sous-traitants de données qu'ils traitent les informations personnelles de manière sécurisée et uniquement selon nos instructions. Nous ne les autorisons pas à utiliser vos informations à leurs propres fins.",
+    "p3": "Nous pouvons divulguer des informations personnelles si nous y sommes contraints par la loi applicable, une décision de justice ou une autorité réglementaire."
+  },
+  "transfers": {
+    "title": "Transferts internationaux de données",
+    "p1": "Certains de nos fournisseurs d'infrastructure et de services peuvent être situés en dehors de notre pays d'établissement, notamment dans des États membres de l'Union européenne ou dans d'autres pays.",
+    "p2": "La loi applicable en matière de protection des données restreint le transfert de données à caractère personnel vers des pays n'assurant pas un niveau de protection adéquat, sauf dans des conditions spécifiques. Lorsque nous effectuons des transferts internationaux de données, nous nous efforçons de le faire en conformité avec ces exigences.",
+    "p4": "Si vous êtes dans l'Espace économique européen, des garanties pertinentes au titre du RGPD peuvent également s'appliquer selon la nature de votre interaction avec [[siteName]]."
+  },
+  "retention": {
+    "title": "Conservation des données",
+    "p1": "Nous conservons les informations personnelles uniquement le temps nécessaire pour atteindre la finalité pour laquelle elles ont été collectées, ou conformément aux exigences légales.",
+    "itemsLabel": "Principes de conservation par catégorie",
+    "items": {
+      "0": {
+        "category": "Demandes de contact",
+        "detail": "Les messages soumis via le formulaire de contact sont conservés pendant une durée suffisante pour traiter la demande et toute relation commerciale en résultant."
+      },
+      "1": {
+        "category": "Communications commerciales",
+        "detail": "Les échanges par e-mail et autres correspondances avec les clients et prospects sont conservés pendant la durée de la relation commerciale, puis pendant une période raisonnable."
+      },
+      "2": {
+        "category": "Journaux techniques et de sécurité",
+        "detail": "Les journaux d'accès aux serveurs et les enregistrements liés à la sécurité sont conservés pendant une période limitée."
+      },
+      "3": {
+        "category": "Données de cookies et de préférences",
+        "detail": "Les données de langue et de préférence stockées dans votre navigateur subsistent jusqu'à ce que vous les supprimiez ou qu'elles expirent selon la configuration du cookie."
+      },
+      "4": {
+        "category": "Données clients (espace futur)",
+        "detail": "Lorsque l'espace client sera disponible, les données de projet, les discussions et les documents téléversés seront conservés pendant la durée de la mission."
+      }
+    },
+    "p2": "Lorsque les informations ne sont plus nécessaires, nous prenons des mesures raisonnables pour les supprimer ou les anonymiser."
+  },
+  "security": {
+    "title": "Sécurité des données",
+    "p1": "Nous appliquons des mesures administratives et techniques raisonnables pour protéger les informations personnelles contre tout accès, divulgation, altération ou perte non autorisés.",
+    "measuresLabel": "Ces mesures comprennent notamment :",
+    "measures": {
+      "0": "Restreindre l'accès aux informations personnelles aux membres habilités de l'équipe qui en ont besoin dans le cadre de leur travail",
+      "1": "Utiliser des protocoles de communication sécurisés pour la transmission des données",
+      "2": "Appliquer des contrôles d'accès et des exigences d'authentification aux systèmes hébergeant des données personnelles",
+      "3": "Traiter les informations des clients avec confidentialité et discrétion professionnelle",
+      "4": "Revoir les pratiques de sécurité à mesure que le site et les services évoluent"
+    },
+    "p2": "Aucune transmission de données sur Internet et aucun système de stockage ne peut être garanti totalement sécurisé. Nous ne pouvons pas offrir une garantie absolue de sécurité, mais nous prenons la protection de vos informations au sérieux."
+  },
+  "rights": {
+    "title": "Vos droits",
+    "p1": "Selon votre lieu de résidence et la loi applicable, vous pouvez disposer de certains droits relatifs à vos informations personnelles. En vertu du droit applicable en matière de protection des données, les individus ont généralement le droit d'accéder à leurs données, de les faire corriger, et dans certaines circonstances de s'opposer à leur traitement ou d'en demander la suppression.",
+    "p2": "Si vous êtes dans l'Espace économique européen, le RGPD peut prévoir des droits supplémentaires, notamment le droit à la portabilité des données, le droit à la limitation du traitement et le droit de retirer votre consentement lorsque le traitement repose sur celui-ci.",
+    "rightsLabel": "Les droits pouvant s'appliquer comprennent :",
+    "rightItems": {
+      "0": "Le droit de savoir si nous détenons des informations personnelles vous concernant et d'en recevoir une copie",
+      "1": "Le droit de faire corriger des informations inexactes",
+      "2": "Le droit de demander la suppression de vos informations, sous réserve des obligations légales applicables",
+      "3": "Le droit de vous opposer à un traitement fondé sur des intérêts légitimes",
+      "4": "Le droit de retirer votre consentement à tout moment lorsque le traitement est fondé sur celui-ci",
+      "5": "Le droit de déposer une plainte auprès de l'INPDP ou auprès de l'autorité de contrôle compétente dans votre pays"
+    },
+    "p3": "Pour exercer l'un de ces droits, veuillez nous contacter à l'adresse indiquée à la section 2. Nous répondrons dans un délai raisonnable conforme à la loi applicable.",
+    "p4": "Tous les droits ne s'appliquent pas dans toutes les situations, et nous pouvons dans certains cas être autorisés à refuser une demande lorsque la loi le permet."
+  },
+  "thirdParty": {
+    "title": "Sites tiers",
+    "p1": "Notre site, nos articles et nos pages de portfolio peuvent contenir des liens vers des sites et services tiers. Ces liens sont fournis pour votre commodité.",
+    "p2": "[[siteName]] ne contrôle pas et n'est pas responsable des pratiques en matière de confidentialité ou du contenu des sites tiers. Lorsque vous suivez un lien vers un site externe, vous quittez notre site et votre utilisation de ce site est régie par ses propres conditions et politique de confidentialité.",
+    "p3": "Nous vous encourageons à consulter les politiques de confidentialité des sites tiers que vous visitez."
+  },
+  "futureWorkspace": {
+    "title": "Espace client futur",
+    "notice": "Les fonctionnalités décrites dans cette section sont planifiées pour une version future et ne sont pas encore disponibles.",
+    "p1": "[[siteName]] prévoit de proposer un espace client authentifié permettant aux clients de suivre l'avancement de leurs projets, de consulter les jalons, d'échanger des messages avec notre équipe, de partager des idées et d'accéder aux documents.",
+    "p2": "Lors du lancement de cet espace, nous prévoyons que son fonctionnement impliquera la collecte et le traitement de catégories supplémentaires d'informations personnelles.",
+    "p3": "Avant la mise en disponibilité de l'espace client, cette politique de confidentialité sera revue et mise à jour. Les clients recevront les avis nécessaires à ce moment-là.",
+    "p4": "Si vous avez des questions concernant nos projets, veuillez nous contacter via les coordonnées de la section 2."
+  },
+  "updates": {
+    "title": "Mises à jour de cette politique",
+    "p1": "Nous pouvons mettre à jour cette politique de confidentialité de temps à autre pour refléter les évolutions de nos services, les exigences légales ou nos pratiques en matière de données.",
+    "p2": "La date d'entrée en vigueur figurant en haut de cette page indique la date de la dernière révision. En cas de modifications substantielles, nous prendrons des mesures raisonnables pour vous en informer.",
+    "p3": "Nous vous encourageons à consulter régulièrement cette politique. La poursuite de l'utilisation du site après une révision constitue votre prise de connaissance de la politique mise à jour."
+  }
+}

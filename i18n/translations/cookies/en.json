@@ -1,0 +1,20 @@
+{
+  "title": "Cookie preferences",
+  "intro": "We use a language preference cookie when you switch languages. No analytics or marketing cookies are active.",
+  "necessary": "Necessary",
+  "necessaryDescription": "Required for the website to work.",
+  "functional": "Functional",
+  "functionalDescription": "Remember preferences you choose, such as your language.",
+  "analytics": "Analytics",
+  "analyticsDescription": "Help us understand how the website is used.",
+  "marketing": "Marketing",
+  "marketingDescription": "Support advertising and campaign measurement.",
+  "acceptAll": "Accept all",
+  "rejectAll": "Reject all",
+  "customize": "Customize preferences",
+  "save": "Save preferences",
+  "close": "Close preferences",
+  "settings": "Cookie settings",
+  "withdraw": "Withdraw optional consent",
+  "preview": "Development preview — no tracking is active."
+}

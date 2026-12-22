@@ -1,0 +1,8 @@
+{
+  "label": "Unexpected error",
+  "title": "Something went wrong.",
+  "description": "We couldn't display this page right now. Please try again, or return to the homepage.",
+  "retry": "Try again",
+  "backHome": "Back to homepage",
+  "actions": "Error recovery options"
+}

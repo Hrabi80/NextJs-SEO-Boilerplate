@@ -1,0 +1,11 @@
+{
+  "requiredHint": "Required",
+  "submitting": "Sending…",
+  "errors": {
+    "required": "This field is required.",
+    "tooShort": "{count, plural, one {Enter at least {min} character.} other {Enter at least {min} characters.}}",
+    "tooLong": "{count, plural, one {Use {max} character or fewer.} other {Use {max} characters or fewer.}}",
+    "invalid": "Check this value and try again.",
+    "invalidEmail": "Enter a valid email address, like name@example.com."
+  }
+}

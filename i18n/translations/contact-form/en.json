@@ -1,0 +1,13 @@
+{
+  "name": "Full name",
+  "email": "Email address",
+  "company": "Company",
+  "companyHint": "Optional.",
+  "message": "How can we help?",
+  "messageHint": "Tell us about your goals, timeline and any useful context.",
+  "submit": "Send message",
+  "namePlaceholder": "Your full name",
+  "emailPlaceholder": "name@company.com",
+  "companyPlaceholder": "Your company or organization",
+  "messagePlaceholder": "Goals, current challenges, timeline, links…"
+}

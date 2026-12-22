@@ -1,0 +1,267 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760"
+  viewBox="0 0 1280 760" preserveAspectRatio="xMidYMid meet"
+  role="img" aria-labelledby="cs-hero-title cs-hero-desc">
+  <title id="cs-hero-title">Co-Scaling — Build together. Scale together.</title>
+  <desc id="cs-hero-desc">A clean software workspace co-created by a client and Co-Scaling: two distinct orange and blue collaborator pointers converge on a modular web and SaaS platform, from which a bold upward growth path emerges. Subtle animated collaboration and growth reinforce Co-Scaling's purpose.</desc>
+
+  <defs>
+    <filter id="cs-h1-main-shadow" x="-25%" y="-30%" width="150%" height="170%">
+      <feDropShadow dx="0" dy="19" stdDeviation="27" flood-color="#174679" flood-opacity=".12"/>
+    </filter>
+    <filter id="cs-h1-lift" x="-35%" y="-45%" width="170%" height="200%">
+      <feDropShadow dx="0" dy="10" stdDeviation="13" flood-color="#174679" flood-opacity=".12"/>
+    </filter>
+    <filter id="cs-h1-chip-shadow" x="-45%" y="-60%" width="190%" height="220%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#164C83" flood-opacity=".15"/>
+    </filter>
+    <clipPath id="cs-h1-canvas-clip">
+      <rect x="252" y="211" width="776" height="357" rx="22"/>
+    </clipPath>
+    <pattern id="cs-h1-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ABC8EB" stroke-width=".9" opacity=".27"/>
+    </pattern>
+    <linearGradient id="cs-h1-well" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F9FCFF"/>
+      <stop offset="1" stop-color="#E9F3FF"/>
+    </linearGradient>
+    <linearGradient id="cs-h1-brand-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1788F0"/>
+      <stop offset="1" stop-color="#0069D9"/>
+    </linearGradient>
+    <linearGradient id="cs-h1-line-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8BC7FF" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#E7F3FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cs-h1-ink-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#243C5A"/>
+      <stop offset="1" stop-color="#112A4D"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    /* Palette follows the earlier Co-Scaling blue / warm orange SVG identity. */
+    .cs-h1 {
+      --brand: #0071E3;
+      --brand-dark: #0859AD;
+      --accent: #C25100;
+      --accent-bright: #E3893D;
+      --ink: #1D2B3E;
+      --muted: #70849B;
+      --line: #DBE7F4;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      isolation: isolate;
+    }
+    .cs-h1 .h1-enter {
+      opacity: 0;
+      transform: translateY(14px);
+      animation: cs-h1-intro .85s cubic-bezier(.22,1,.36,1) forwards;
+    }
+    .cs-h1 .h1-d1 { animation-delay: .09s; }
+    .cs-h1 .h1-d2 { animation-delay: .25s; }
+    .cs-h1 .h1-d3 { animation-delay: .42s; }
+    .cs-h1 .h1-d4 { animation-delay: .58s; }
+    .cs-h1 .h1-focus {
+      animation: cs-h1-focus 5.6s ease-in-out 1.4s infinite;
+    }
+    .cs-h1 .h1-ping {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: cs-h1-ping 3.8s ease-in-out 1s infinite;
+    }
+    .cs-h1 .h1-ping-late { animation-delay: 2.3s; }
+    .cs-h1 .h1-blue-glow {
+      animation: cs-h1-blue-glow 4.8s ease-in-out 1.7s infinite;
+    }
+    .cs-h1 .h1-orange-trace {
+      fill: none;
+      stroke: #E58E45;
+      stroke-width: 4;
+      stroke-linecap: round;
+      stroke-dasharray: 13 300;
+      animation: cs-h1-trace 6.5s linear 1.4s infinite;
+    }
+    .cs-h1 .h1-growth-trace {
+      fill: none;
+      stroke: #0071E3;
+      stroke-width: 7;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 32 410;
+      animation: cs-h1-growth 5.8s linear 1.8s infinite;
+    }
+    .cs-h1 .h1-bars {
+      transform-box: fill-box;
+      transform-origin: center bottom;
+      animation: cs-h1-bars 5.6s ease-in-out 1.55s infinite;
+    }
+    .cs-h1 .h1-bar-2 { animation-delay: 1.85s; }
+    .cs-h1 .h1-bar-3 { animation-delay: 2.2s; }
+    .cs-h1 .h1-bar-4 { animation-delay: 2.6s; }
+    @keyframes cs-h1-intro {
+      from { opacity: 0; transform: translateY(14px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes cs-h1-focus {
+      0%, 100% { opacity: .52; }
+      50% { opacity: 1; }
+    }
+    @keyframes cs-h1-ping {
+      0%, 100% { opacity: .66; transform: scale(.91); }
+      50% { opacity: 1; transform: scale(1.16); }
+    }
+    @keyframes cs-h1-blue-glow {
+      0%, 100% { opacity: .24; }
+      50% { opacity: .78; }
+    }
+    @keyframes cs-h1-trace {
+      from { stroke-dashoffset: 313; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes cs-h1-growth {
+      from { stroke-dashoffset: 442; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes cs-h1-bars {
+      0%, 100% { transform: scaleY(1); }
+      50% { transform: scaleY(1.045); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cs-h1 .h1-enter, .cs-h1 .h1-focus, .cs-h1 .h1-ping,
+      .cs-h1 .h1-blue-glow, .cs-h1 .h1-orange-trace,
+      .cs-h1 .h1-growth-trace, .cs-h1 .h1-bars {
+        animation: none !important;
+      }
+      .cs-h1 .h1-enter { opacity: 1; transform: none; }
+      .cs-h1 .h1-orange-trace { stroke-dashoffset: 153; }
+      .cs-h1 .h1-growth-trace { stroke-dashoffset: 225; }
+    }
+  </style>
+
+  <g class="cs-h1">
+    <!-- Transparent canvas: designed to sit beside live HTML hero copy. -->
+    <circle cx="643" cy="370" r="339" fill="#E3F0FF" opacity=".52"/>
+    <circle cx="643" cy="370" r="304" fill="none" stroke="#9EC8F3" stroke-width="2" opacity=".34"/>
+    <circle cx="643" cy="370" r="268" fill="none" stroke="#91BCEB" stroke-width="2" stroke-dasharray="5 12" opacity=".28"/>
+    <circle cx="1065" cy="145" r="7" fill="#EBA66D" opacity=".75"/>
+    <circle cx="207" cy="594" r="5" fill="#0071E3" opacity=".36"/>
+    <path d="M1108 560h11m-5.5-5.5v11" stroke="#C25100" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+    <path d="M161 196h12m-6-6v12" stroke="#0071E3" stroke-width="2.5" stroke-linecap="round" opacity=".44"/>
+
+    <!-- Single familiar Co-Scaling editorial workspace. -->
+    <g class="h1-enter h1-d1">
+      <rect x="214" y="108" width="852" height="544" rx="34" fill="#FFFFFF" filter="url(#cs-h1-main-shadow)"/>
+      <rect x="244" y="139" width="38" height="38" rx="12" fill="url(#cs-h1-brand-fill)"/>
+      <!-- Two rising, interlocking strokes act as a portable Co-Scaling monogram. -->
+      <path d="M253 162l8-9 6 5 8-10" fill="none" stroke="white" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M268 148h7v7" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="294" y="165" font-size="17" font-weight="760" letter-spacing="1.1" fill="#263A52">GROWTH WORKSPACE</text>
+      <rect x="842" y="144" width="190" height="31" rx="15.5" fill="#EEF7FF"/>
+      <circle class="h1-ping" cx="860" cy="160" r="5.5" fill="#0071E3"/>
+      <text x="874" y="165" font-size="13" font-weight="680" fill="#285A88">BUILDING TOGETHER</text>
+      <path d="M244 193H1037" stroke="#E9EFF7" stroke-width="2"/>
+      <rect x="252" y="211" width="776" height="357" rx="22" fill="url(#cs-h1-well)"/>
+      <g clip-path="url(#cs-h1-canvas-clip)">
+        <rect x="252" y="211" width="776" height="357" fill="url(#cs-h1-grid)"/>
+        <ellipse cx="766" cy="385" rx="302" ry="225" fill="#D4E9FF" opacity=".44"/>
+        <circle cx="716" cy="386" r="212" fill="none" stroke="#A9CCE9" stroke-width="2" opacity=".33"/>
+      </g>
+      <path d="M252 585H1028" stroke="#E9EFF7" stroke-width="1.5"/>
+      <circle cx="267" cy="616" r="5.5" fill="#0071E3"/>
+      <text x="281" y="622" font-size="16" font-weight="720" fill="#263A52">ONE SHARED DIRECTION</text>
+      <text x="1028" y="622" text-anchor="end" font-size="14" font-weight="660" letter-spacing="1" fill="#738AA3">BUILT TO SCALE</text>
+    </g>
+
+    <!-- One core product, not a catalogue: a coherent software platform. -->
+    <g class="h1-enter h1-d2">
+      <rect x="347" y="245" width="584" height="284" rx="21" fill="#FFFFFF" filter="url(#cs-h1-lift)"/>
+      <rect x="347" y="245" width="584" height="47" rx="21" fill="#FFFFFF"/>
+      <path d="M347 275v17h584v-17" fill="#FFFFFF"/>
+      <path d="M348 292h582" stroke="#E4ECF5" stroke-width="1.7"/>
+      <circle cx="375" cy="269" r="5.5" fill="#E9AC7E"/>
+      <circle cx="393" cy="269" r="5.5" fill="#D8E6F4"/>
+      <circle cx="411" cy="269" r="5.5" fill="#D8E6F4"/>
+      <rect x="453" y="257" width="246" height="24" rx="12" fill="#F1F6FD"/>
+      <circle cx="470" cy="269" r="4" fill="#B7CCE2"/>
+      <rect x="480" y="265.5" width="121" height="7" rx="3.5" fill="#CAD9E8"/>
+      <rect x="875" y="259" width="30" height="20" rx="7" fill="#E8F3FF"/>
+      <path d="M883 269h15" stroke="#0071E3" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- A compact modular system panel: site, app and automation as one product. -->
+      <text x="377" y="332" font-size="12" font-weight="750" letter-spacing="1.5" fill="#7E92A7">YOUR DIGITAL SYSTEM</text>
+      <g id="cs-h1-modules">
+        <rect x="373" y="349" width="197" height="47" rx="12" fill="#F4F9FE" stroke="#E3EEF9"/>
+        <rect x="384" y="360" width="27" height="25" rx="7" fill="#DDEEFF"/>
+        <rect x="390" y="366" width="15" height="12" rx="2" fill="none" stroke="#0071E3" stroke-width="1.8"/>
+        <path d="M391 370h13" stroke="#0071E3" stroke-width="1.3"/>
+        <text x="424" y="377" font-size="14.2" font-weight="680" fill="#2E4965">Web experiences</text>
+
+        <rect x="373" y="407" width="197" height="47" rx="12" fill="#F4F9FE" stroke="#E3EEF9"/>
+        <rect x="384" y="418" width="27" height="25" rx="7" fill="#DDEEFF"/>
+        <path d="M390 424h15v4h-15zm0 7h15v4h-15z" fill="none" stroke="#0071E3" stroke-width="1.4" stroke-linejoin="round"/>
+        <text x="424" y="436" font-size="14.2" font-weight="680" fill="#2E4965">SaaS platforms</text>
+
+        <rect x="373" y="465" width="197" height="47" rx="12" fill="#F4F9FE" stroke="#E3EEF9"/>
+        <rect x="384" y="476" width="27" height="25" rx="7" fill="#DDEEFF"/>
+        <circle cx="390" cy="482" r="2.6" fill="#0071E3"/>
+        <circle cx="405" cy="488.5" r="2.6" fill="#0071E3"/>
+        <circle cx="391" cy="495" r="2.6" fill="#0071E3"/>
+        <path d="M393 483l9.5 4m-9 7l9-4" fill="none" stroke="#0071E3" stroke-width="1.7"/>
+        <text x="424" y="494" font-size="14.2" font-weight="680" fill="#2E4965">Smart workflows</text>
+      </g>
+      <!-- Narrow, stable visual division; the graph is part of the same product. -->
+      <path d="M590 320V499" stroke="#E4EEF8" stroke-width="2"/>
+      <text x="619" y="332" font-size="12" font-weight="750" letter-spacing="1.5" fill="#7E92A7">GROWTH ENABLED</text>
+      <path d="M622 484H898" stroke="#CADCED" stroke-width="2" stroke-linecap="round"/>
+      <g fill="none" stroke="#D6E5F3" stroke-width="1.5" stroke-dasharray="4 7">
+        <path d="M622 436H898"/><path d="M622 390H898"/><path d="M622 344H898"/>
+      </g>
+      <!-- Four calm blue capability blocks increase upward in height. -->
+      <g class="h1-bars"><rect x="633" y="445" width="43" height="39" rx="7" fill="#F5CBA4"/></g>
+      <g class="h1-bars h1-bar-2"><rect x="694" y="421" width="43" height="63" rx="7" fill="#83BEF6"/></g>
+      <g class="h1-bars h1-bar-3"><rect x="755" y="388" width="43" height="96" rx="7" fill="#4E9BEC"/></g>
+      <g class="h1-bars h1-bar-4"><rect x="816" y="356" width="43" height="128" rx="7" fill="#1684EC"/></g>
+      <!-- Rising growth trajectory is static in silhouette, animated only as an accent. -->
+      <path d="M643 423C686 425 704 397 728 389S781 370 801 346S838 331 866 307"
+        fill="none" stroke="#E6F2FF" stroke-width="12" stroke-linecap="round"/>
+      <path d="M643 423C686 425 704 397 728 389S781 370 801 346S838 331 866 307"
+        fill="none" stroke="#0071E3" stroke-width="5.8" stroke-linecap="round"/>
+      <path class="h1-growth-trace" d="M643 423C686 425 704 397 728 389S781 370 801 346S838 331 866 307"/>
+      <path d="M852 308l15-3-4 15" fill="none" stroke="#0071E3" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <g fill="#FFFFFF" stroke="#0071E3" stroke-width="3.5">
+        <circle cx="643" cy="423" r="6" stroke="#DA8B49"/>
+        <circle cx="728" cy="389" r="6"/>
+        <circle cx="801" cy="346" r="6"/>
+      </g>
+    </g>
+
+    <!-- Two collaborators have equal status and visibly act on the SAME system. -->
+    <g class="h1-enter h1-d3">
+      <!-- Both pointer stems terminate inside the shared platform, not outside it. -->
+      <path d="M244 389C286 389 309 372 350 372" fill="none" stroke="#E7A369" stroke-width="3.5" stroke-dasharray="5 10" stroke-linecap="round"/>
+      <path class="h1-orange-trace" d="M244 389C286 389 309 372 350 372"/>
+      <circle class="h1-ping" cx="350" cy="372" r="6" fill="#D77A2B"/>
+      <rect x="110" y="335" width="171" height="57" rx="18" fill="#FFFFFF" filter="url(#cs-h1-chip-shadow)"/>
+      <rect x="122" y="347" width="33" height="33" rx="11" fill="#FFF0E2"/>
+      <path d="M133 353l10 13-6-2-3 7z" fill="#C25100"/>
+      <text x="166" y="357" font-size="10" font-weight="720" letter-spacing="1.1" fill="#AF681E">THE CLIENT</text>
+      <text x="166" y="374" font-size="14" font-weight="760" fill="#2C4058">Your vision</text>
+
+      <path d="M942 418C980 418 1005 390 1043 375" fill="none" stroke="#7EB5EE" stroke-width="3.5" stroke-dasharray="5 10" stroke-linecap="round"/>
+      <circle class="h1-ping h1-ping-late" cx="942" cy="418" r="6" fill="#0071E3"/>
+      <rect x="995" y="378" width="177" height="57" rx="18" fill="#FFFFFF" filter="url(#cs-h1-chip-shadow)"/>
+      <rect x="1007" y="390" width="33" height="33" rx="11" fill="#E5F2FF"/>
+      <path d="M1015 417l3-19 11 14-8-2-4 8z" fill="#0071E3"/>
+      <text x="1050" y="400" font-size="10" font-weight="720" letter-spacing=".9" fill="#196FB9">THE STUDIO</text>
+      <text x="1050" y="418" font-size="14" font-weight="760" fill="#2C4058">Co-Scaling</text>
+    </g>
+
+    <!-- Soft unifying connection and small proof-of-life indicators. -->
+    <g class="h1-enter h1-d4">
+      <path d="M571 430h27" stroke="#C4DDF6" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="605" cy="430" r="9" fill="#E2F1FF"/>
+      <circle class="h1-ping h1-ping-late" cx="605" cy="430" r="3.7" fill="#0071E3"/>
+      <circle cx="996" cy="256" r="10" fill="#E5F3FF" opacity=".85"/>
+      <path d="M991 256h10m-5-5v10" stroke="#0071E3" stroke-width="2.2" opacity=".75"/>
+    </g>
+  </g>
+</svg>

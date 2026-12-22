@@ -1,0 +1,13 @@
+{
+  "name": "Nom complet",
+  "email": "Adresse e-mail",
+  "company": "Entreprise",
+  "companyHint": "Facultatif.",
+  "message": "Comment pouvons-nous vous aider ?",
+  "messageHint": "Parlez-nous de vos objectifs, de votre calendrier et de tout contexte utile.",
+  "submit": "Envoyer le message",
+  "namePlaceholder": "Votre nom complet",
+  "emailPlaceholder": "nom@entreprise.com",
+  "companyPlaceholder": "Votre entreprise ou organisation",
+  "messagePlaceholder": "Objectifs, difficultés actuelles, calendrier, liens…"
+}

@@ -1,0 +1,392 @@
+{
+  "metaTitle": "Développement de CMS sur mesure et CMS headless | [[siteName]]",
+  "metaDescription": "Nous concevons et développons des CMS sur mesure et headless, notamment avec Payload CMS et Next.js, pour donner à votre équipe la liberté de publier, gérer et faire évoluer vos contenus.",
+  "hero": {
+    "kicker": "Développement CMS et gestion de contenu",
+    "titleLine1": "Des solutions CMS sur mesure",
+    "titleLine2": "conçues autour de votre activité",
+    "intro": "Nous concevons et développons des systèmes de gestion de contenu qui donnent à votre équipe la liberté de publier, gérer et développer votre présence numérique. Des sites sur mesure aux plateformes CMS headless évolutives, nous construisons des solutions autour de vos contenus, de vos processus et de vos objectifs.",
+    "primary": "Parler de votre projet CMS",
+    "secondary": "Découvrir nos projets",
+    "highlights": ["Autonomie éditoriale", "Architecture prête pour le SEO", "Développement flexible et évolutif"],
+    "imageAlt": "Espace de contenu avec un éditeur de page à côté d’un aperçu du site en direct"
+  },
+  "team": {
+    "kicker": "Pensé pour votre équipe",
+    "title": "Votre site doit évoluer avec votre activité.",
+    "intro": [
+      "Un site web n’est pas un produit figé après sa mise en ligne. Vos services évoluent, vos contenus se développent et votre entreprise découvre de nouvelles opportunités.",
+      "Nous créons des solutions CMS qui permettent à votre équipe d’effectuer ces changements en autonomie, tout en conservant un design cohérent et une base technique fiable."
+    ],
+    "features": {
+      "autonomy": {
+        "title": "Autonomie sur les contenus",
+        "text": "Mettez à jour vos pages, publiez des articles, gérez vos services et créez de nouveaux contenus sans solliciter un développeur à chaque modification."
+      },
+      "consistency": {
+        "title": "Cohérence du design",
+        "text": "Utilisez des blocs de contenu prédéfinis et réutilisables pour créer des pages tout en préservant votre identité de marque."
+      },
+      "visibility": {
+        "title": "Visibilité dans les moteurs de recherche",
+        "text": "Gérez les métadonnées SEO, les URL, les contenus structurés et les liens internes grâce à une expérience éditoriale pensée pour la visibilité."
+      },
+      "flexibility": {
+        "title": "Flexibilité à long terme",
+        "text": "Appuyez-vous sur une architecture maintenable, capable d’accueillir de nouveaux contenus, intégrations et besoins à mesure que votre organisation grandit."
+      }
+    }
+  },
+  "services": {
+    "kicker": "Notre expertise",
+    "title": "Des services de développement CMS pour chaque étape de votre activité",
+    "intro": "Que vous lanciez un nouveau site, remplaciez un système de gestion de contenu existant ou développiez une plateforme numérique plus avancée, nous vous aidons à choisir et mettre en place l’architecture adaptée à vos besoins.",
+    "items": {
+      "custom": {
+        "title": "Développement de CMS sur mesure",
+        "text": "Des systèmes de gestion de contenu adaptés à votre activité, avec des structures de contenu, des interfaces d’administration et des processus éditoriaux personnalisés."
+      },
+      "headless": {
+        "title": "Développement de CMS headless",
+        "text": "Des plateformes de contenu flexibles qui séparent la gestion du contenu de sa présentation, pour diffuser vos contenus sur vos sites, applications et autres canaux numériques."
+      },
+      "website": {
+        "title": "Développement de sites avec CMS",
+        "text": "Des sites institutionnels, plateformes marketing et expériences éditoriales professionnels intégrant des fonctionnalités de gestion de contenu."
+      },
+      "migration": {
+        "title": "Migration et modernisation de CMS",
+        "text": "Quittez un système de gestion de contenu vieillissant ou un constructeur de sites limitant pour une architecture plus flexible et plus facile à maintenir."
+      },
+      "integrations": {
+        "title": "Intégrations CMS",
+        "text": "Connectez votre système de gestion de contenu à vos CRM, outils d’analyse, applications métier, API externes et automatisations."
+      },
+      "maintenance": {
+        "title": "Maintenance et évolution de CMS",
+        "text": "Gardez une plateforme fiable et adaptable grâce aux mises à jour techniques, à l’amélioration des performances et au développement continu de fonctionnalités."
+      }
+    }
+  },
+  "everyday": {
+    "kicker": "Conçu pour le quotidien",
+    "title": "Tout ce dont votre équipe a besoin pour gérer ses contenus en confiance",
+    "intro": "Un CMS performant doit simplifier le travail de votre équipe. Nous concevons l’expérience d’administration autour des personnes qui créent, relisent et publient les contenus.",
+    "imageAlt": "Espace de contenu listant les pages avec leur statut de publication",
+    "groups": {
+      "content": {
+        "title": "Gestion des contenus",
+        "points": [
+          "Types de contenus et collections personnalisés",
+          "Blocs de construction de pages réutilisables",
+          "Édition de texte enrichi",
+          "Gestion des médias et des ressources",
+          "Relations entre contenus structurés"
+        ]
+      },
+      "editorial": {
+        "title": "Processus éditoriaux",
+        "points": [
+          "Contenus en brouillon et publiés",
+          "Aperçu des contenus en direct",
+          "Historique des révisions",
+          "Publication programmée",
+          "Circuits de validation personnalisés si nécessaire"
+        ]
+      },
+      "admin": {
+        "title": "Administration et sécurité",
+        "points": [
+          "Contrôle d’accès basé sur les rôles",
+          "Permissions utilisateurs détaillées",
+          "Authentification",
+          "Interfaces d’administration personnalisées",
+          "Validation des données"
+        ]
+      },
+      "growth": {
+        "title": "Croissance et intégrations",
+        "points": [
+          "Diffusion des contenus via API",
+          "Intégration de services externes",
+          "Automatisation des contenus",
+          "Publication multicanale",
+          "Fonctionnalités métier sur mesure"
+        ]
+      }
+    },
+    "note": "Chaque fonctionnalité est choisie selon vos besoins réels. Nous évitons d’ajouter de la complexité lorsqu’une solution plus simple suffit."
+  },
+  "architecture": {
+    "kicker": "Choisir la bonne architecture",
+    "title": "CMS traditionnel ou CMS headless ?",
+    "intro": "Il n’existe pas de solution de gestion de contenu universelle. La bonne architecture dépend de la façon dont votre entreprise crée ses contenus, propose ses expériences numériques et souhaite faire évoluer sa plateforme.",
+    "listTitle": "Idéal pour :",
+    "options": {
+      "traditional": {
+        "title": "CMS traditionnel",
+        "text": "La gestion des contenus et la présentation du site sont généralement assurées par le même système.",
+        "diagram": ["CMS + site"],
+        "points": [
+          "Sites éditoriaux classiques",
+          "Besoins de publication simples",
+          "Équipes recherchant une administration familière",
+          "Projets avec peu d’intégrations"
+        ]
+      },
+      "headless": {
+        "title": "CMS headless",
+        "text": "Les contenus sont gérés dans une couche dédiée et diffusés vers des sites, applications ou autres interfaces via des API.",
+        "diagram": ["CMS", "API", "Site / applications"],
+        "points": [
+          "Expériences numériques sur mesure",
+          "Plusieurs canaux de diffusion",
+          "Structures de contenu complexes",
+          "Développement frontend indépendant",
+          "Intégrations avancées et évolutivité à long terme"
+        ]
+      }
+    },
+    "table": {
+      "caption": "Comparaison entre CMS traditionnel et CMS headless",
+      "columns": ["Critère", "CMS traditionnel", "CMS headless"],
+      "rows": {
+        "architecture": {
+          "label": "Architecture",
+          "traditional": "Contenus et site dans un même système",
+          "headless": "Couche de contenu et diffusion via API"
+        },
+        "frontend": {
+          "label": "Flexibilité du frontend",
+          "traditional": "Thèmes et extensions",
+          "headless": "Choix frontend indépendants"
+        },
+        "editorial": {
+          "label": "Expérience éditoriale",
+          "traditional": "Processus familiers et intégrés",
+          "headless": "Processus adaptés aux contenus et aux canaux"
+        },
+        "reuse": {
+          "label": "Réutilisation des contenus",
+          "traditional": "Généralement centrée sur un seul site",
+          "headless": "Contenus structurés partagés entre canaux"
+        },
+        "integrations": {
+          "label": "Capacités d’intégration",
+          "traditional": "Souvent via des extensions",
+          "headless": "Pilotées par API, avec intégrations sur mesure"
+        },
+        "complexity": {
+          "label": "Complexité technique",
+          "traditional": "Souvent plus simple pour un site classique",
+          "headless": "Plus d’éléments à concevoir et à maintenir"
+        }
+      }
+    },
+    "note": "Nous évaluons ensemble vos besoins métier, vos processus éditoriaux et vos contraintes techniques avant de recommander une architecture CMS. Nous choisissons les technologies selon les besoins de votre projet."
+  },
+  "payload": {
+    "cta": "Découvrir Payload CMS et Next.js",
+    "kicker": "Notre expertise technologique",
+    "title": "Une gestion de contenu moderne avec Payload CMS et Next.js",
+    "relatedLabel": "Découvrir la plateforme",
+    "articleLink": "Lire notre guide sur Payload CMS",
+    "intro": [
+      "Pour les projets qui demandent plus de flexibilité, des structures de contenu sur mesure et un contrôle technique approfondi, nous utilisons Payload CMS avec Next.js pour créer des plateformes numériques puissantes et intégrées.",
+      "Payload est un framework open source de gestion de contenu et de backend, basé sur TypeScript, qui s’intègre nativement à Next.js. Il nous permet de créer une expérience d’administration adaptée à votre activité tout en gardant le contrôle sur l’application et ses données."
+    ],
+    "flow": {
+      "admin": "Administration des contenus",
+      "content": "Contenus structurés et API",
+      "website": "Site Next.js"
+    },
+    "features": {
+      "content": {
+        "title": "Construit autour de vos contenus",
+        "text": "Définissez des modèles de contenu, des relations et des règles éditoriales qui reflètent le fonctionnement réel de votre organisation."
+      },
+      "integrated": {
+        "title": "Une expérience de développement intégrée",
+        "text": "Reliez le site, l’interface d’administration et les fonctionnalités backend au sein d’une architecture technique cohérente."
+      },
+      "openSource": {
+        "title": "Une base open source",
+        "text": "Gardez le contrôle sur votre code, vos données et vos choix de déploiement sans dépendre entièrement d’un constructeur de sites propriétaire."
+      },
+      "performance": {
+        "title": "Un développement orienté performance",
+        "text": "Associez contenus structurés et capacités de rendu, de cache et d’optimisation de Next.js pour des expériences rapides et visibles."
+      },
+      "flexible": {
+        "title": "Flexible par conception",
+        "text": "Étendez votre plateforme avec des fonctionnalités sur mesure, de l’authentification, des API et des intégrations à mesure que vos besoins évoluent."
+      }
+    }
+  },
+  "seo": {
+    "kicker": "Pensé pour la visibilité",
+    "title": "Un CMS au service de votre stratégie SEO",
+    "intro": "La visibilité dans les moteurs de recherche repose sur une base technique et éditoriale solide. Nous développons des systèmes de gestion de contenu optimisés pour le SEO qui donnent à votre équipe les outils pour créer, organiser et optimiser ses contenus sans obstacle technique inutile.",
+    "groups": {
+      "editorial": {
+        "title": "Contrôles SEO éditoriaux",
+        "points": [
+          "Titres de page et méta-descriptions personnalisés",
+          "Slugs d’URL modifiables",
+          "Métadonnées de partage social",
+          "Texte alternatif des images",
+          "Gestion des URL canoniques"
+        ]
+      },
+      "technical": {
+        "title": "Fondations SEO techniques",
+        "points": [
+          "Rendu des pages adapté aux moteurs de recherche",
+          "Sitemaps XML",
+          "Intégration de données structurées",
+          "Gestion des redirections",
+          "Contrôle de l’indexation",
+          "Opportunités de maillage interne"
+        ]
+      },
+      "performance": {
+        "title": "Performance et accessibilité",
+        "points": [
+          "Diffusion optimisée des images",
+          "Rendu et cache efficaces",
+          "Structures de page sémantiques",
+          "Prise en compte des Core Web Vitals",
+          "Composants de contenu accessibles"
+        ]
+      }
+    },
+    "card": {
+      "title": "Des contenus pour une recherche en évolution",
+      "paragraphs": [
+        "Des contenus structurés et clairement organisés aident les moteurs de recherche et les systèmes de découverte basés sur l’IA à interpréter les informations publiées sur votre site.",
+        "Nous concevons des modèles de contenu et des structures de pages adaptés à la fois aux lecteurs et aux informations lisibles par les machines."
+      ],
+      "link": "Découvrir nos services SEO"
+    },
+    "note": "Un CMS doit laisser à votre équipe la liberté de publier et d’optimiser ses contenus à mesure que votre stratégie SEO évolue."
+  },
+  "experiences": {
+    "kicker": "Adapté à différents besoins métier",
+    "title": "Une approche, différentes expériences éditoriales",
+    "intro": "De la communication institutionnelle aux catalogues dynamiques et aux plateformes éditoriales, nous développons des solutions CMS adaptées à la façon dont votre organisation crée et diffuse l’information.",
+    "relatedLabel": "Expertises associées",
+    "relatedWeb": "Développement web",
+    "relatedAi": "Automatisation IA",
+    "items": {
+      "corporate": {
+        "title": "Sites institutionnels et B2B",
+        "text": "Gérez vos services, informations d’entreprise, études de cas, pages sectorielles et ressources depuis une interface d’administration structurée."
+      },
+      "marketing": {
+        "title": "Sites marketing et de génération de leads",
+        "text": "Publiez des pages de campagne, des landing pages, des contenus orientés conversion et des ressources pédagogiques avec des blocs réutilisables."
+      },
+      "catalogs": {
+        "title": "Catalogues et plateformes d’annonces",
+        "text": "Organisez produits, véhicules, services ou autres annonces dynamiques grâce à des champs personnalisés, des catégories et des relations entre contenus."
+      },
+      "editorial": {
+        "title": "Plateformes éditoriales et de ressources",
+        "text": "Gérez articles, auteurs, catégories, guides, publications et ressources documentaires grâce à des processus éditoriaux dédiés."
+      },
+      "platforms": {
+        "title": "Plateformes et applications numériques",
+        "text": "Intégrez la gestion de contenu dans des applications clients, des portails et des plateformes nécessitant des fonctionnalités métier sur mesure."
+      },
+      "multichannel": {
+        "title": "Plateformes de contenu multicanales",
+        "text": "Centralisez des contenus structurés et rendez-les disponibles sur différentes interfaces numériques grâce à une architecture de contenu partagée."
+      }
+    }
+  },
+  "work": {
+    "kicker": "Projets sélectionnés",
+    "title": "Nos solutions CMS en pratique",
+    "intro": "Découvrez comment nous adaptons la gestion de contenu à différents secteurs, besoins éditoriaux et objectifs métier.",
+    "viewAll": "Voir tous les projets",
+    "projects": {}
+  },
+  "migration": {
+    "kicker": "Avancer sans repartir de zéro",
+    "title": "Votre CMS actuel ne suffit plus ?",
+    "intro": [
+      "Votre système de gestion de contenu actuel a peut-être bien servi votre entreprise à une étape précédente. À mesure que vos contenus, vos intégrations et vos besoins techniques grandissent, ses limites peuvent devenir difficiles à gérer.",
+      "Nous vous accompagnons vers un CMS plus adapté tout en préservant la valeur de votre site et de vos contenus existants."
+    ],
+    "cta": "Parler de votre migration CMS",
+    "flow": ["Plateforme existante", "Cartographier et migrer", "CMS moderne"],
+    "considerations": {
+      "title": "Ce que nous prenons en compte lors d’une migration",
+      "points": [
+        "Contenus et structures de données existants",
+        "Export et transformation des contenus",
+        "Conservation des URL et plan de redirections",
+        "Métadonnées SEO existantes",
+        "Migration des médias et des ressources",
+        "Intégrations métier",
+        "Processus éditoriaux",
+        "Planification des tests et du déploiement"
+      ]
+    },
+    "scenarios": {
+      "title": "Scénarios de migration possibles",
+      "points": [
+        "De WordPress vers un CMS headless sur mesure",
+        "Modernisation d’un CMS ancien",
+        "D’un constructeur de sites vers une plateforme développée sur mesure",
+        "Migration d’un CMS headless existant",
+        "De sites statiques vers des plateformes de contenu modifiables"
+      ]
+    },
+    "note": "Notre objectif est d’améliorer la façon dont votre site est géré, maintenu et amené à évoluer."
+  },
+  "process": {
+    "kicker": "Notre méthode",
+    "title": "Un système de gestion de contenu que nous construisons ensemble",
+    "intro": [
+      "Votre CMS doit refléter le fonctionnement de votre organisation, et non imposer à votre équipe des contraintes techniques inutiles.",
+      "Nous travaillons avec vous tout au long du projet, de la compréhension de vos contenus et de vos besoins métier jusqu’aux choix techniques et à l’accompagnement de votre équipe après la mise en ligne."
+    ],
+    "steps": {
+      "understand": {
+        "title": "Comprendre vos besoins",
+        "text": "Nous étudions votre activité, vos contenus existants, vos processus éditoriaux, vos contraintes techniques et vos objectifs futurs."
+      },
+      "design": {
+        "title": "Concevoir l’architecture des contenus",
+        "text": "Ensemble, nous définissons les modèles de contenu, les composants réutilisables, les permissions et l’expérience d’administration."
+      },
+      "build": {
+        "title": "Développer et intégrer",
+        "text": "Nous développons le CMS et le site, connectons les intégrations nécessaires et validons progressivement la solution avec votre équipe."
+      },
+      "launch": {
+        "title": "Lancer et transmettre",
+        "text": "Nous préparons la plateforme pour la production et aidons votre équipe à gérer ses contenus en autonomie."
+      },
+      "support": {
+        "title": "Accompagner et faire évoluer",
+        "text": "Nous restons disponibles pour améliorer la solution, répondre à de nouveaux besoins et accompagner l’évolution de votre plateforme."
+      }
+    },
+    "note": "De la première conversation aux améliorations futures, le projet reste une démarche partagée."
+  },
+  "faq": {
+    "kicker": "Questions fréquentes",
+    "title": "Questions fréquentes sur le développement de CMS",
+    "items": {}
+  },
+  "cta": {
+    "kicker": "Construisons ensemble",
+    "title": "Un CMS qui fonctionne comme votre entreprise.",
+    "text": "Que vous créiez un nouveau site ou modernisiez une plateforme existante, nous vous aidons à définir la bonne architecture de contenu et à construire une solution qui soutient votre équipe aujourd’hui et votre activité demain.",
+    "primary": "Parler de votre projet",
+    "secondary": "Découvrir nos projets",
+    "note": "Un échange collaboratif autour de vos besoins, de vos contenus et de la suite."
+  }
+}

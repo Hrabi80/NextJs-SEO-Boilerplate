@@ -1,0 +1,176 @@
+/* Generate the candidates used by the typed resolvers with Tailwind's own breakpoints. */
+@source inline("{sm:,md:,lg:,xl:,}[--cs-layout-display:{flex,inline-flex}]");
+@source inline("{sm:,md:,lg:,xl:,}[--cs-layout-direction:{row,row-reverse,column,column-reverse}]");
+@source inline("{sm:,md:,lg:,xl:,}[--cs-layout-wrap:{nowrap,wrap,wrap-reverse}]");
+@source inline("{sm:,md:,lg:,xl:,}[--cs-layout-align:{auto,flex-start,flex-end,start,end,center,stretch,baseline}]");
+@source inline("{sm:,md:,lg:,xl:,}[--cs-layout-justify:{flex-start,flex-end,start,end,center,space-between,space-around,space-evenly}]");
+@source inline("{sm:,md:,lg:,xl:,}[--cs-layout-grow:{0,1}]");
+@source inline("{sm:,md:,lg:,xl:,}cs-layout-grow-{equal,intrinsic,off}");
+@source inline("{sm:,md:,lg:,xl:,}cs-layout-span-{fixed,auto,content}");
+
+@source inline("sm:[--cs-layout-gap:var(--cs-layout-gap-sm)] sm:[--cs-layout-row-gap:var(--cs-layout-row-gap-sm)] sm:[--cs-layout-column-gap:var(--cs-layout-column-gap-sm)]");
+@source inline("md:[--cs-layout-gap:var(--cs-layout-gap-md)] md:[--cs-layout-row-gap:var(--cs-layout-row-gap-md)] md:[--cs-layout-column-gap:var(--cs-layout-column-gap-md)]");
+@source inline("lg:[--cs-layout-gap:var(--cs-layout-gap-lg)] lg:[--cs-layout-row-gap:var(--cs-layout-row-gap-lg)] lg:[--cs-layout-column-gap:var(--cs-layout-column-gap-lg)]");
+@source inline("xl:[--cs-layout-gap:var(--cs-layout-gap-xl)] xl:[--cs-layout-row-gap:var(--cs-layout-row-gap-xl)] xl:[--cs-layout-column-gap:var(--cs-layout-column-gap-xl)]");
+@source inline("sm:[--cs-layout-span:var(--cs-layout-span-sm)] sm:[--cs-layout-offset:var(--cs-layout-offset-sm)] sm:[--cs-layout-order:var(--cs-layout-order-sm)]");
+@source inline("md:[--cs-layout-span:var(--cs-layout-span-md)] md:[--cs-layout-offset:var(--cs-layout-offset-md)] md:[--cs-layout-order:var(--cs-layout-order-md)]");
+@source inline("lg:[--cs-layout-span:var(--cs-layout-span-lg)] lg:[--cs-layout-offset:var(--cs-layout-offset-lg)] lg:[--cs-layout-order:var(--cs-layout-order-lg)]");
+@source inline("xl:[--cs-layout-span:var(--cs-layout-span-xl)] xl:[--cs-layout-offset:var(--cs-layout-offset-xl)] xl:[--cs-layout-order:var(--cs-layout-order-xl)]");
+@source inline("sm:[--cs-layout-columns:var(--cs-layout-columns-sm)] sm:[--cs-layout-row-span:var(--cs-layout-row-span-sm)]");
+@source inline("md:[--cs-layout-columns:var(--cs-layout-columns-md)] md:[--cs-layout-row-span:var(--cs-layout-row-span-md)]");
+@source inline("lg:[--cs-layout-columns:var(--cs-layout-columns-lg)] lg:[--cs-layout-row-span:var(--cs-layout-row-span-lg)]");
+@source inline("xl:[--cs-layout-columns:var(--cs-layout-columns-xl)] xl:[--cs-layout-row-span:var(--cs-layout-row-span-xl)]");
+
+@utility cs-layout-span-fixed {
+  --cs-layout-grid-column-end: span var(--cs-layout-track-span);
+  --cs-layout-basis: var(--cs-layout-track-width);
+  --cs-layout-col-grow: var(--cs-layout-parent-grow);
+  --cs-layout-offset-limit: calc(var(--cs-layout-parent-columns) - var(--cs-layout-track-span));
+}
+
+@utility cs-layout-span-auto {
+  --cs-layout-grid-column-end: auto;
+  --cs-layout-basis: 0px;
+  --cs-layout-col-grow: 1;
+  --cs-layout-offset-limit: calc(var(--cs-layout-parent-columns) - 1);
+}
+
+@utility cs-layout-span-content {
+  --cs-layout-grid-column-end: auto;
+  --cs-layout-basis: max-content;
+  --cs-layout-col-grow: 0;
+  --cs-layout-offset-limit: calc(var(--cs-layout-parent-columns) - 1);
+}
+
+@utility cs-layout-grow-equal {
+  & > :where(*) {
+    --cs-layout-child-grow: 1;
+    --cs-layout-child-basis: 0px;
+    --cs-layout-child-min: 0px;
+  }
+}
+
+@utility cs-layout-grow-intrinsic {
+  & > :where(*) {
+    --cs-layout-child-grow: 1;
+  }
+}
+
+@utility cs-layout-grow-off {
+  & > :where(*) {
+    --cs-layout-child-grow: initial;
+    --cs-layout-child-basis: initial;
+    --cs-layout-child-min: initial;
+  }
+}
+
+@layer components {
+  .cs-layout-flex,
+  .cs-layout-grid {
+    --cs-layout-align: initial;
+    --cs-layout-justify: initial;
+    --cs-layout-gap-xs: initial;
+    --cs-layout-row-gap-xs: initial;
+    --cs-layout-column-gap-xs: initial;
+    --cs-layout-gap: var(--cs-layout-gap-xs, var(--cs-layout-default-gap));
+    --cs-layout-row-gap: var(--cs-layout-row-gap-xs, var(--cs-layout-gap));
+    --cs-layout-column-gap: var(--cs-layout-column-gap-xs, var(--cs-layout-gap));
+
+    align-items: var(--cs-layout-align, var(--cs-layout-default-align, stretch));
+    justify-content: var(--cs-layout-justify, flex-start);
+    row-gap: var(--cs-layout-row-gap);
+    column-gap: var(--cs-layout-column-gap);
+  }
+
+  .cs-layout-flex {
+    --cs-layout-display: initial;
+    --cs-layout-direction: initial;
+    --cs-layout-wrap: initial;
+    --cs-layout-default-align: stretch;
+    --cs-layout-default-direction: row;
+    --cs-layout-default-wrap: nowrap;
+    --cs-layout-default-gap: 0px;
+
+    display: var(--cs-layout-display, flex);
+    flex-direction: var(--cs-layout-direction, var(--cs-layout-default-direction));
+    flex-wrap: var(--cs-layout-wrap, var(--cs-layout-default-wrap));
+  }
+
+  .cs-layout-stack {
+    --cs-layout-default-direction: column;
+    --cs-layout-default-gap: var(--cs-space-4);
+  }
+
+  .cs-layout-group {
+    --cs-layout-default-align: center;
+    --cs-layout-default-wrap: wrap;
+    --cs-layout-default-gap: var(--cs-space-4);
+  }
+
+  .cs-layout-group-grow > :where(*) {
+    --cs-layout-child-grow: initial;
+    --cs-layout-child-basis: initial;
+    --cs-layout-child-min: initial;
+
+    flex-grow: var(--cs-layout-child-grow, revert-layer);
+    flex-basis: var(--cs-layout-child-basis, revert-layer);
+    min-inline-size: var(--cs-layout-child-min, revert-layer);
+  }
+
+  .cs-layout-grid {
+    @apply flex flex-wrap;
+    --cs-layout-columns-xs: initial;
+    --cs-layout-columns: var(--cs-layout-columns-xs, 12);
+    --cs-layout-grow: 0;
+    --cs-layout-default-align: stretch;
+    --cs-layout-default-gap: var(--cs-space-4);
+  }
+
+  .cs-layout-col {
+    --cs-layout-parent-columns: 12;
+    --cs-layout-parent-gap: 0px;
+    --cs-layout-parent-grow: 0;
+    --cs-layout-align: initial;
+    --cs-layout-span-xs: initial;
+    --cs-layout-row-span-xs: initial;
+    --cs-layout-offset-xs: initial;
+    --cs-layout-order-xs: initial;
+    --cs-layout-span: var(--cs-layout-span-xs, var(--cs-layout-parent-columns));
+    --cs-layout-row-span: var(--cs-layout-row-span-xs, 1);
+    --cs-layout-grid-column-end: span var(--cs-layout-track-span);
+    --cs-layout-offset: var(--cs-layout-offset-xs, 0);
+    --cs-layout-order: var(--cs-layout-order-xs, 0);
+    --cs-layout-track-span: min(var(--cs-layout-span), var(--cs-layout-parent-columns));
+    --cs-layout-track-width: max(0px, calc(var(--cs-layout-pitch) * var(--cs-layout-track-span) - var(--cs-layout-parent-gap)));
+    --cs-layout-pitch: calc((100% + var(--cs-layout-parent-gap)) / var(--cs-layout-parent-columns));
+    --cs-layout-basis: var(--cs-layout-track-width);
+    --cs-layout-col-grow: var(--cs-layout-parent-grow);
+    --cs-layout-offset-limit: calc(var(--cs-layout-parent-columns) - var(--cs-layout-track-span));
+    --cs-layout-offset-size: min(100%, calc(var(--cs-layout-pitch) * min(var(--cs-layout-offset), var(--cs-layout-offset-limit))));
+
+    align-self: var(--cs-layout-align, auto);
+    order: var(--cs-layout-order);
+    flex: var(--cs-layout-col-grow) 0 var(--cs-layout-basis);
+    min-inline-size: 0;
+    max-inline-size: max(0px, calc(100% - var(--cs-layout-offset-size)));
+    margin-inline-start: var(--cs-layout-offset-size);
+  }
+
+  .cs-layout-grid > .cs-layout-col {
+    --cs-layout-parent-columns: var(--cs-layout-columns);
+    --cs-layout-parent-gap: var(--cs-layout-column-gap);
+    --cs-layout-parent-grow: var(--cs-layout-grow);
+  }
+
+  .cs-layout-tracks {
+    display: grid;
+    grid-template-columns: repeat(var(--cs-layout-columns), minmax(0, 1fr));
+  }
+
+  .cs-layout-tracks > .cs-layout-col {
+    grid-column-end: var(--cs-layout-grid-column-end);
+    grid-row-end: span var(--cs-layout-row-span);
+    margin-inline-start: 0;
+    max-inline-size: none;
+  }
+}

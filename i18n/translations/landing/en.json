@@ -1,0 +1,62 @@
+{
+  "heroKicker": "Your technology & growth partner",
+  "heroTitleLine1": "We build digital products.",
+  "heroTitleLine2": "We scale businesses together.",
+  "heroIntro": "From high-performing websites and custom software to SEO and AI-powered automation, we help ambitious businesses build better, grow smarter and operate more efficiently.",
+  "heroPrimaryCta": "Let's Collaborate",
+  "heroSecondaryCta": "Explore Our Work",
+  "heroImageAlt": "A shared growth workspace where the client's vision and the [[siteName]] studio connect web experiences, SaaS platforms and smart workflows to a rising growth chart.",
+  "workKicker": "Our work",
+  "workTitle": "Real projects. Real business challenges.",
+  "workIntro": "We turn complex requirements into practical digital solutions. Every project is an opportunity to solve meaningful problems, deliver value and build something that lasts.",
+  "workViewAll": "View All Projects",
+  "servicesKicker": "What we do",
+  "servicesTitle": "The right expertise for your next challenge.",
+  "servicesIntro": "Whether you are establishing your digital presence, building a new product or improving existing operations, we help you choose and implement the right technology.",
+  "services": {
+    "software": {
+      "title": "Software Engineering",
+      "text": "Custom software, business applications, dashboards and integrations designed around the way your organization works."
+    },
+    "web": {
+      "title": "Web Development",
+      "text": "Fast, responsive and accessible websites engineered for performance, user experience and long-term scalability."
+    },
+    "seo": {
+      "title": "Search Engine Optimization (SEO)",
+      "text": "Data-driven SEO strategies, technical optimization and content foundations that help your business become more visible to the right audience."
+    },
+    "cms": {
+      "title": "CMS Website Development",
+      "text": "Flexible, easy-to-manage websites that give your team control over its content without unnecessary technical complexity."
+    },
+    "saas": {
+      "title": "SaaS Development",
+      "text": "Scalable software products, from MVP development to production-ready applications that evolve with your business."
+    },
+    "ai": {
+      "title": "AI Agents & Automation",
+      "text": "Practical AI solutions that automate repetitive work, connect business tools and support smarter everyday operations."
+    }
+  },
+  "purposeKicker": "Engineering with purpose",
+  "purposeTitle": "Your business goals come before our technology choices.",
+  "purposeIntro": "We believe great technology starts with understanding the problem, not choosing the tool.",
+  "purpose1Title": "Business-first thinking",
+  "purpose1Text": "We understand your objectives, challenges and customers before proposing a solution.",
+  "purpose2Title": "Engineering that lasts",
+  "purpose2Text": "We build with performance, security, maintainability and scalability in mind.",
+  "purpose3Title": "Transparent collaboration",
+  "purpose3Text": "Clear communication, shared priorities and regular updates keep you involved throughout the process.",
+  "purpose4Title": "AI where it creates value",
+  "purpose4Text": "We use artificial intelligence where it solves real problems and improves business efficiency.",
+  "purpose5Title": "Built for ownership",
+  "purpose5Text": "Your digital products should remain understandable, maintainable and adaptable.",
+  "purpose6Title": "Long-term commitment",
+  "purpose6Text": "Launching your project can be the beginning of your next stage of growth.",
+  "faqKicker": "Common questions",
+  "faqTitle": "What you might want to know.",
+  "faq": {},
+  "metaTitle": "[[siteName]] | Software & Web Agency",
+  "metaDescription": "A software and web agency where every client becomes a collaborator."
+}

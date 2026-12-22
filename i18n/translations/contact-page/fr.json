@@ -1,0 +1,34 @@
+{
+  "kicker": "Contact",
+  "title": "Parlons de ce dont votre entreprise a besoin.",
+  "intro": "Partagez quelques mots sur le défi, le produit ou l'amélioration que vous envisagez. Nous commençons par comprendre vos objectifs avant de parler d'approche technique.",
+  "formTitle": "Parlez-nous de votre projet",
+  "formIntro": "Quelques informations suffisent pour lancer la conversation.",
+  "privacyNotice": "Nous utilisons vos informations uniquement pour répondre à votre demande. Consultez notre <link>politique de confidentialité</link>.",
+  "detailsTitle": "Coordonnées",
+  "email": "E-mail",
+  "location": "Adresse",
+  "linkedin": "LinkedIn",
+  "linkedinLabel": "[[siteName]] sur LinkedIn",
+  "stepsTitle": "La suite",
+  "steps": [
+    {
+      "title": "Nous étudions votre demande",
+      "text": "Nous lisons votre message pour comprendre vos objectifs, vos contraintes et votre contexte."
+    },
+    {
+      "title": "Nous revenons vers vous",
+      "text": "Nous vous répondons par e-mail pour poser nos questions et voir si et comment nous pouvons vous aider."
+    },
+    {
+      "title": "Nous convenons d'une approche",
+      "text": "Le périmètre, le calendrier et une estimation viennent une fois le travail bien compris ensemble."
+    }
+  ],
+  "successTitle": "Message envoyé",
+  "successDescription": "Merci de nous avoir contactés. Notre équipe étudiera votre message et vous répondra par e-mail.",
+  "errorTitle": "Votre message n'a pas pu être envoyé",
+  "errorDescription": "Vos informations sont toujours dans le formulaire. Réessayez dans un instant, ou écrivez-nous à {email}.",
+  "rateLimitedTitle": "Merci de patienter avant d'envoyer un autre message",
+  "rateLimitedDescription": "Nous avons reçu plusieurs messages en peu de temps. Vos informations sont toujours dans le formulaire : réessayez plus tard, ou écrivez-nous à {email}."
+}

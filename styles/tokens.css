@@ -1,0 +1,178 @@
+:root {
+  --cs-blue-50: #eaf3ff;
+  --cs-blue-100: #cce3ff;
+  --cs-blue-200: #b8d7ff;
+  --cs-blue-300: #8cc0ff;
+  --cs-blue-400: #4d9df0;
+  --cs-blue-500: #0071e3;
+  --cs-blue-600: #0066cc;
+  --cs-blue-700: #0a57b0;
+  --cs-blue-800: #0a3f8c;
+  --cs-blue-900: #062b61;
+  --cs-orange-50: #fff3eb;
+  --cs-orange-100: #ffd3b0;
+  --cs-orange-200: #ffb27a;
+  --cs-orange-300: #ff9a57;
+  --cs-orange-400: #e06a1a;
+  --cs-orange-500: #c25100;
+  --cs-orange-600: #a34400;
+  --cs-orange-700: #7a3300;
+  --cs-orange-800: #592500;
+  --cs-orange-900: #3a1800;
+  --cs-neutral-0: #ffffff;
+  --cs-neutral-50: #f5f5f7;
+  --cs-neutral-100: #e5e5ea;
+  --cs-neutral-200: #d2d2d7;
+  --cs-neutral-300: #aeaeb2;
+  --cs-neutral-400: #8e8e93;
+  --cs-neutral-500: #6e6e73;
+  --cs-neutral-600: #48484a;
+  --cs-neutral-700: #3a3a3c;
+  --cs-neutral-800: #2c2c2e;
+  --cs-neutral-900: #1d1d1f;
+  --cs-neutral-1000: #000000;
+  --cs-red-500: #d70015;
+
+  --cs-canvas: var(--cs-neutral-0);
+  --cs-surface: var(--cs-neutral-50);
+  --cs-elevated: var(--cs-neutral-0);
+  --cs-inverse: var(--cs-neutral-900);
+  --cs-inverse-hover: var(--cs-neutral-800);
+  --cs-fg: var(--cs-neutral-900);
+  --cs-fg-muted: var(--cs-neutral-500);
+  --cs-fg-subtle: var(--cs-neutral-400);
+  --cs-fg-inverse: var(--cs-neutral-0);
+  --cs-fg-inverse-muted: var(--cs-neutral-300);
+  --cs-on-brand: var(--cs-neutral-0);
+  --cs-link: var(--cs-blue-600);
+  --cs-line: var(--cs-neutral-100);
+  --cs-line-strong: var(--cs-neutral-300);
+  --cs-brand: var(--cs-blue-500);
+  --cs-brand-hover: var(--cs-blue-600);
+  --cs-brand-subtle: var(--cs-blue-100);
+  --cs-accent: var(--cs-orange-500);
+  --cs-accent-fg: var(--cs-orange-600);
+  --cs-accent-subtle: var(--cs-orange-50);
+  --cs-control: var(--cs-neutral-100);
+  --cs-control-hover: var(--cs-neutral-200);
+  --cs-danger: var(--cs-red-500);
+
+  --cs-logo-color-main-tint: var(--cs-blue-100);
+  --cs-logo-color-main-blue: var(--cs-blue-500);
+  --cs-logo-color-main-orange: var(--cs-orange-500);
+  --cs-logo-color-secondary-tint: var(--cs-blue-100);
+  --cs-logo-color-secondary-blue: var(--cs-blue-500);
+  --cs-logo-color-secondary-orange: var(--cs-orange-500);
+  --cs-logo-color-wordmark: var(--cs-neutral-900);
+  --cs-logo-color-surface: var(--cs-neutral-0);
+  --cs-logo-dark-main-tint: var(--cs-neutral-700);
+  --cs-logo-dark-main-blue: var(--cs-blue-500);
+  --cs-logo-dark-main-orange: var(--cs-orange-500);
+  --cs-logo-dark-secondary-tint: var(--cs-blue-100);
+  --cs-logo-dark-secondary-blue: var(--cs-blue-500);
+  --cs-logo-dark-secondary-orange: var(--cs-orange-500);
+  --cs-logo-dark-wordmark: var(--cs-neutral-50);
+  --cs-logo-dark-surface: var(--cs-neutral-900);
+  --cs-logo-mono-main-tint: var(--cs-neutral-200);
+  --cs-logo-mono-main-blue: var(--cs-neutral-500);
+  --cs-logo-mono-main-orange: var(--cs-neutral-900);
+  --cs-logo-mono-secondary-tint: var(--cs-neutral-300);
+  --cs-logo-mono-secondary-blue: var(--cs-neutral-600);
+  --cs-logo-mono-secondary-orange: var(--cs-neutral-900);
+  --cs-logo-mono-wordmark: var(--cs-neutral-900);
+  --cs-logo-mono-surface: var(--cs-neutral-0);
+  --cs-logo-reversed-main-tint: var(--cs-blue-400);
+  --cs-logo-reversed-main-blue: var(--cs-blue-200);
+  --cs-logo-reversed-main-orange: var(--cs-neutral-0);
+  --cs-logo-reversed-secondary-tint: var(--cs-blue-300);
+  --cs-logo-reversed-secondary-blue: var(--cs-blue-100);
+  --cs-logo-reversed-secondary-orange: var(--cs-neutral-0);
+  --cs-logo-reversed-wordmark: var(--cs-neutral-0);
+  --cs-logo-reversed-surface: var(--cs-blue-500);
+
+  --cs-radius-xs: 8px;
+  --cs-radius-sm: 12px;
+  --cs-radius-md: 16px;
+  --cs-radius-nav: 20px;
+  --cs-radius-lg: 24px;
+  --cs-radius-card: 28px;
+  --cs-radius-xl: 32px;
+  --cs-radius-xxl: 48px;
+  --cs-radius-full: 9999px;
+  --cs-button-sm-inline: 16px;
+  --cs-button-sm-block: 8px;
+  --cs-button-md-inline: 22px;
+  --cs-button-md-block: 12px;
+  --cs-button-lg-inline: 28px;
+  --cs-button-lg-block: 14px;
+  --cs-space-1: 4px;
+  --cs-space-2: 8px;
+  --cs-space-3: 12px;
+  --cs-space-4: 16px;
+  --cs-space-5: 20px;
+  --cs-space-6: 24px;
+  --cs-space-8: 32px;
+  --cs-space-10: 40px;
+  --cs-space-12: 48px;
+  --cs-space-16: 64px;
+  --cs-space-20: 80px;
+  --cs-space-24: 96px;
+  --cs-space-30: 120px;
+  --cs-elevation-1: 0 1px 2px rgb(29 29 31 / 0.06), 0 2px 8px rgb(29 29 31 / 0.04);
+  --cs-elevation-2: 0 4px 12px rgb(29 29 31 / 0.06), 0 12px 32px rgb(29 29 31 / 0.08);
+  --cs-elevation-3: 0 8px 24px rgb(29 29 31 / 0.08), 0 24px 64px rgb(29 29 31 / 0.14);
+  --cs-shadow-focus: 0 0 0 4px rgb(0 113 227 / 0.35);
+  --cs-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --cs-ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --cs-duration-fast: 200ms;
+  --cs-duration-base: 500ms;
+  --cs-duration-slow: 600ms;
+  --cs-duration-loop: 900ms;
+  --cs-delay-menu: 100ms;
+  --cs-delay-menu-close: 280ms;
+  --cs-container-sm: 960px;
+  --cs-container-md: 1280px;
+  --cs-container-lg: 1440px;
+  --cs-container-xl: 1600px;
+  --cs-page-gutter: 20px;
+  --cs-section-sm: 64px;
+  --cs-section-md: 96px;
+  --cs-section-lg: 120px;
+}
+
+[data-theme="dark"] {
+  --cs-canvas: var(--cs-neutral-900);
+  --cs-surface: var(--cs-neutral-800);
+  --cs-elevated: var(--cs-neutral-700);
+  --cs-inverse: var(--cs-neutral-50);
+  --cs-inverse-hover: var(--cs-neutral-200);
+  --cs-fg: var(--cs-neutral-50);
+  --cs-fg-muted: var(--cs-neutral-300);
+  --cs-fg-subtle: var(--cs-neutral-500);
+  --cs-fg-inverse: var(--cs-neutral-900);
+  --cs-fg-inverse-muted: var(--cs-neutral-600);
+  --cs-on-brand: var(--cs-neutral-0);
+  --cs-link: var(--cs-blue-300);
+  --cs-line: var(--cs-neutral-700);
+  --cs-line-strong: var(--cs-neutral-600);
+  --cs-brand: var(--cs-blue-500);
+  --cs-brand-hover: var(--cs-blue-400);
+  --cs-brand-subtle: var(--cs-blue-900);
+  --cs-accent: var(--cs-orange-400);
+  --cs-accent-fg: var(--cs-orange-200);
+  --cs-accent-subtle: var(--cs-orange-800);
+  --cs-control: var(--cs-neutral-700);
+  --cs-control-hover: var(--cs-neutral-600);
+  --cs-danger: var(--cs-red-500);
+}
+
+@media (min-width: 768px) {
+  :root {
+    --cs-page-gutter: 40px;
+  }
+}
+@media (min-width: 1200px) {
+  :root {
+    --cs-page-gutter: 80px;
+  }
+}

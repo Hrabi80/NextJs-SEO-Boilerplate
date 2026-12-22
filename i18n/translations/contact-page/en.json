@@ -1,0 +1,34 @@
+{
+  "kicker": "Contact",
+  "title": "Let’s talk about what your business needs.",
+  "intro": "Share a little about the challenge, product or improvement you have in mind. We start by understanding your goals before discussing a technical approach.",
+  "formTitle": "Tell us about your project",
+  "formIntro": "A few details are enough to start the conversation.",
+  "privacyNotice": "We use your details only to answer your request. Read our <link>privacy policy</link>.",
+  "detailsTitle": "Contact details",
+  "email": "Email",
+  "location": "Location",
+  "linkedin": "LinkedIn",
+  "linkedinLabel": "[[siteName]] on LinkedIn",
+  "stepsTitle": "What happens next",
+  "steps": [
+    {
+      "title": "We review your request",
+      "text": "We read your message to understand your goals, constraints and context."
+    },
+    {
+      "title": "We get back to you",
+      "text": "We reply by email to ask our questions and discuss whether and how we can help."
+    },
+    {
+      "title": "We agree on an approach",
+      "text": "Scope, timing and an estimate come once we understand the work together."
+    }
+  ],
+  "successTitle": "Message sent",
+  "successDescription": "Thank you for getting in touch. Our team will review your message and reply by email.",
+  "errorTitle": "Your message could not be sent",
+  "errorDescription": "Your details are still in the form. Please try again in a moment, or email us at {email}.",
+  "rateLimitedTitle": "Please wait before sending another message",
+  "rateLimitedDescription": "We have received several messages in a short time. Your details are still in the form: please try again later, or email us at {email}."
+}

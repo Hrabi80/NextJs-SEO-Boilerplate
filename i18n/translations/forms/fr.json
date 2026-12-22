@@ -1,0 +1,11 @@
+{
+  "requiredHint": "Obligatoire",
+  "submitting": "Envoi en cours…",
+  "errors": {
+    "required": "Ce champ est obligatoire.",
+    "tooShort": "{count, plural, one {Saisissez au moins {min} caractère.} other {Saisissez au moins {min} caractères.}}",
+    "tooLong": "{count, plural, one {Utilisez {max} caractère au maximum.} other {Utilisez {max} caractères au maximum.}}",
+    "invalid": "Vérifiez cette valeur et réessayez.",
+    "invalidEmail": "Saisissez une adresse e-mail valide, par exemple nom@exemple.com."
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "metaTitle": "Agence de développement Payload CMS et Next.js | [[siteName]]",
+  "metaDescription": "Nous développons des sites sur mesure et multilingues avec Payload CMS et Next.js : votre équipe maîtrise ses contenus, le design reste libre et la base technique évolue avec vous.",
+  "serviceName": "Développement Payload CMS et Next.js",
+  "breadcrumb": {
+    "label": "Fil d’Ariane",
+    "parent": "Solutions CMS",
+    "current": "Payload CMS et Next.js"
+  },
+  "hero": {
+    "kicker": "Développement Payload CMS et Next.js",
+    "title": "Des sites sur mesure avec Payload CMS et Next.js.",
+    "intro": "Nous développons des sites web sur mesure, gérés par un CMS, en associant Payload CMS à Next.js. Votre équipe met à jour ses contenus en toute autonomie, sur un site pensé pour votre activité, votre marque et vos ambitions à long terme.",
+    "body": "Du site corporate multilingue à la plateforme éditoriale avancée, nous concevons des solutions qui concilient simplicité éditoriale, souplesse technique et performance.",
+    "primary": "Parlons de votre projet",
+    "secondary": "Voir nos projets Payload CMS",
+    "imageAlt": "Illustration d’un espace de gestion de contenu listant les pages d’un site, comme l’accueil, les services et le contact, avec leur statut de publication"
+  },
+  "technology": {
+    "kicker": "La technologie",
+    "title": "Qu’est-ce que Payload CMS ?",
+    "intro": [
+      "Payload CMS est un système de gestion de contenu open source et un framework applicatif. Il permet aux développeurs de créer des expériences numériques sur mesure, tout en offrant aux équipes éditoriales une interface dédiée à la gestion des contenus.",
+      "Contrairement aux CMS traditionnels, qui lient souvent la gestion des contenus à des thèmes prédéfinis, Payload repose sur une architecture headless : la gestion des contenus est séparée de leur présentation aux visiteurs.",
+      "En associant Payload CMS et Next.js, nous développons un site entièrement personnalisé, accompagné d’une interface d’administration adaptée aux besoins de votre activité.",
+      "Son architecture moderne en TypeScript prend également en charge les contenus structurés, les API, l’authentification, le contrôle des accès, la localisation et la gestion des médias."
+    ],
+    "supportingTitle": "Un système de gestion de contenu construit autour de votre activité.",
+    "flow": {
+      "team": {
+        "title": "Votre équipe éditoriale",
+        "text": "Rédige, met à jour et publie les contenus"
+      },
+      "admin": {
+        "title": "L’administration Payload CMS",
+        "text": "Contenus structurés, médias et droits d’accès"
+      },
+      "website": {
+        "title": "Votre site Next.js sur mesure",
+        "text": "Présente ces contenus à vos visiteurs"
+      }
+    }
+  },
+  "foundations": {
+    "kicker": "Fondations techniques",
+    "title": "Un CMS flexible. Un site construit sur mesure.",
+    "intro": "Associer Payload CMS à Next.js nous permet de livrer des sites gérés par un CMS sans sacrifier la liberté de design ni freiner les évolutions futures.",
+    "items": {
+      "architecture": {
+        "title": "Une architecture de contenu sur mesure",
+        "text": "Structurez vos pages, services, articles, projets et autres informations selon vos besoins, au lieu de plier vos contenus à des modèles prédéfinis."
+      },
+      "independence": {
+        "title": "L’autonomie sur vos contenus",
+        "text": "Votre équipe gère les mises à jour courantes depuis une interface d’administration dédiée, sans toucher au code source."
+      },
+      "performance": {
+        "title": "Performance et SEO technique",
+        "text": "Des sites construits avec des stratégies de rendu adaptées, des images optimisées, des contenus structurés, des métadonnées localisées et de solides fondations SEO."
+      },
+      "multilingual": {
+        "title": "Une gestion multilingue des contenus",
+        "text": "Gérez vos contenus en plusieurs langues, avec des pages localisées, des contenus traduits et une stratégie de référencement international."
+      },
+      "hosting": {
+        "title": "Maîtrise de l’hébergement et des données",
+        "text": "Choisissez l’infrastructure d’hébergement adaptée et gardez la main sur votre application et vos données grâce à une architecture auto-hébergeable."
+      },
+      "integrations": {
+        "title": "Intégrations sur mesure et évolutivité",
+        "text": "Enrichissez votre site d’API, d’intégrations métier, de droits d’accès et de fonctionnalités spécifiques à mesure que vos besoins évoluent."
+      }
+    }
+  },
+  "management": {
+    "kicker": "Gestion des contenus",
+    "title": "Vos contenus. Votre équipe. Votre contrôle.",
+    "intro": [
+      "Gérer votre site ne devrait pas vous obliger à solliciter un développeur pour modifier un titre, publier un article ou remplacer une image.",
+      "Nous configurons l’interface d’administration Payload CMS selon vos besoins éditoriaux : la gestion des contenus reste simple, et le design comme la structure technique de votre site sont préservés."
+    ],
+    "imageAlt": "Illustration d’un éditeur de page avec les champs titre, URL et sections, à côté d’un aperçu en direct du site",
+    "capabilities": {
+      "edit": {
+        "title": "Modifier les contenus du site",
+        "text": "Mettez à jour titres, descriptions, services et informations sur votre activité."
+      },
+      "media": {
+        "title": "Gérer les médias",
+        "text": "Importez et organisez images, documents et autres médias."
+      },
+      "articles": {
+        "title": "Publier des articles",
+        "text": "Rédigez, modifiez et publiez actualités, analyses et contenus éditoriaux."
+      },
+      "projects": {
+        "title": "Gérer vos réalisations",
+        "text": "Ajoutez et mettez à jour vos références et études de cas."
+      },
+      "pages": {
+        "title": "Créer de nouvelles pages",
+        "text": "Assemblez des blocs de contenu prédéfinis, lorsqu’ils sont prévus."
+      },
+      "preview": {
+        "title": "Prévisualiser les modifications",
+        "text": "Relisez vos brouillons et prévisualisez-les avant publication, lorsque l’option est activée."
+      },
+      "translations": {
+        "title": "Gérer les traductions",
+        "text": "Tenez à jour les versions localisées de vos contenus."
+      },
+      "permissions": {
+        "title": "Contrôler les accès",
+        "text": "Attribuez les droits selon les responsabilités de chacun."
+      }
+    },
+    "note": "Votre équipe gère en autonomie les modifications courantes. La création de nouveaux types de composants, une refonte graphique importante ou des fonctionnalités avancées peuvent en revanche nécessiter du développement."
+  },
+  "projects": {
+    "kicker": "Réalisations",
+    "title": "Payload CMS dans des projets concrets.",
+    "intro": "Nous adaptons l’architecture de gestion de contenu à chaque secteur, à chaque organisation éditoriale et à chaque besoin métier.",
+    "viewAll": "Voir toutes nos réalisations",
+    "items": {}
+  },
+  "fit": {
+    "kicker": "Choisir la bonne base",
+    "title": "Payload CMS est-il le bon choix pour votre projet ?",
+    "intro": "Tous les sites n’appellent pas la même architecture de gestion de contenu. Chez [[siteName]], nous choisissons nos technologies en fonction de vos besoins métier, de votre organisation éditoriale, de vos contraintes techniques et de vos objectifs à long terme.",
+    "good": {
+      "title": "Payload CMS est adapté si :",
+      "points": [
+        "Vous avez besoin d’un site entièrement sur mesure plutôt que d’un thème prédéfini.",
+        "Votre équipe met régulièrement à jour les contenus du site.",
+        "Vous gérez des contenus en plusieurs langues.",
+        "Votre activité nécessite des modèles de contenu structurés ou spécifiques.",
+        "Vous devez connecter votre site à d’autres applications.",
+        "Vous souhaitez garder de la souplesse sur l’hébergement et la gestion des données.",
+        "Vous prévoyez que votre site évolue avec votre activité."
+      ]
+    },
+    "alternative": {
+      "title": "Une autre solution sera peut-être plus pertinente si :",
+      "points": [
+        "Votre site ne compte que quelques pages rarement mises à jour.",
+        "Vous n’avez pas besoin d’interface d’administration.",
+        "Un modèle de site standard répond à vos besoins.",
+        "Vous préférez un constructeur de site entièrement visuel, sans code.",
+        "Vos besoins techniques sont limités.",
+        "Vous voulez une plateforme gérée, avec un minimum de responsabilités d’infrastructure."
+      ]
+    },
+    "note": "Pour un site plus modeste, une solution Next.js légère, générée de façon statique, peut constituer une base plus simple et mieux adaptée. Notre objectif est de recommander la bonne architecture, pas d’utiliser Payload CMS pour chaque projet."
+  },
+  "comparison": {
+    "kicker": "Comparatif des CMS",
+    "title": "Payload CMS ou un autre CMS ?",
+    "intro": "Choisir un CMS ne se résume pas à comparer des fonctionnalités. Le bon choix dépend de votre organisation éditoriale, de vos besoins de développement, de vos préférences d’hébergement, de votre budget et du niveau de contrôle que vous souhaitez sur votre plateforme.",
+    "table": {
+      "caption": "Comparaison de Payload CMS avec WordPress, Strapi, Sanity, Contentful et Webflow",
+      "columns": ["CMS", "Architecture", "Hébergement", "Personnalisation", "Idéal pour"],
+      "rows": {
+        "payload": {
+          "label": "Payload CMS",
+          "values": [
+            "CMS headless orienté code",
+            "Auto-hébergé, ou hébergement géré via l’offre entreprise de Payload",
+            "Configuration en TypeScript et frontend sur mesure",
+            "Sites Next.js sur mesure et applications riches en contenu"
+          ]
+        },
+        "wordpress": {
+          "label": "WordPress",
+          "values": [
+            "CMS traditionnel avec capacités headless",
+            "Auto-hébergé ou hébergement géré",
+            "Thèmes, extensions et développement spécifique",
+            "Blogs, plateformes éditoriales et sites d’entreprise classiques"
+          ]
+        },
+        "strapi": {
+          "label": "Strapi",
+          "values": [
+            "CMS headless orienté API",
+            "Auto-hébergé ou Strapi Cloud",
+            "Modèles de contenu, API et extensions personnalisés",
+            "Projets avec un backend CMS séparé du frontend"
+          ]
+        },
+        "sanity": {
+          "label": "Sanity",
+          "values": [
+            "Plateforme de contenu structuré",
+            "Content Lake hébergé et Studio personnalisable",
+            "Contenus définis par schémas et interface éditoriale configurable",
+            "Flux éditoriaux collaboratifs et contenus structurés"
+          ]
+        },
+        "contentful": {
+          "label": "Contentful",
+          "values": [
+            "CMS headless composable",
+            "Plateforme SaaS gérée",
+            "Modèles de contenu, API et intégrations",
+            "Organisations ayant besoin d’une infrastructure de contenu multicanale gérée"
+          ]
+        },
+        "webflow": {
+          "label": "Webflow",
+          "values": [
+            "Constructeur de site visuel avec CMS",
+            "Principalement hébergé par Webflow",
+            "Design visuel et collections de contenu",
+            "Sites marketing et contenus gérés visuellement"
+          ]
+        }
+      }
+    },
+    "versus": {
+      "wordpress": {
+        "title": "Payload CMS ou WordPress",
+        "text": "WordPress offre un écosystème établi de thèmes, d’extensions et d’outils de publication. Payload propose une approche orientée code, particulièrement pertinente lorsqu’un projet exige des structures de contenu sur mesure et une intégration étroite avec Next.js."
+      },
+      "strapi": {
+        "title": "Payload CMS ou Strapi",
+        "text": "Les deux permettent la gestion de contenu headless et l’auto-hébergement. Strapi fonctionne généralement comme un backend CMS distinct, tandis que Payload peut s’intégrer directement dans une application Next.js : une option intéressante pour un projet unifié en TypeScript."
+      },
+      "sanity": {
+        "title": "Payload CMS, Sanity ou Contentful",
+        "text": "Sanity et Contentful fournissent une infrastructure de contenu gérée, dotée de solides capacités éditoriales. Payload devient particulièrement intéressant lorsqu’un projet demande davantage de contrôle sur le déploiement, la base de données et l’architecture applicative."
+      },
+      "webflow": {
+        "title": "Payload CMS ou Webflow",
+        "text": "Webflow convient bien aux sites conçus visuellement et aux équipes marketing. Associé à Next.js, Payload offre une approche pilotée par le code, adaptée aux projets qui demandent une logique applicative plus spécifique et une architecture sur mesure."
+      }
+    },
+    "closing": "Aucun CMS n’est supérieur en toutes circonstances. Nous analysons les besoins de chaque projet et recommandons la solution qui offre le meilleur équilibre entre expérience éditoriale, souplesse de développement et maintenance à long terme.",
+    "sourceSeparator": ", ",
+    "sourcesLabel": "Sources (documentation officielle) :",
+    "reviewed": "Dernière vérification le {date}"
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "title": "Questions fréquentes sur Payload CMS.",
+    "items": {}
+  },
+  "cta": {
+    "title": "Construisons un site que votre équipe gère facilement et qui grandit avec votre activité.",
+    "text": "Que vous prépariez un nouveau site, évaluiez des solutions de CMS headless ou souhaitiez améliorer une plateforme existante, nous vous aidons à identifier la bonne base technique.",
+    "primary": "Collaborons ensemble",
+    "secondary": "Découvrir nos solutions CMS"
+  }
+}

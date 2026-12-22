@@ -1,0 +1,20 @@
+{
+  "title": "Préférences de cookies",
+  "intro": "Nous utilisons un cookie de préférence linguistique lorsque vous changez de langue. Aucun cookie d’analyse ou de marketing n’est actif.",
+  "necessary": "Nécessaires",
+  "necessaryDescription": "Indispensables au fonctionnement du site.",
+  "functional": "Fonctionnels",
+  "functionalDescription": "Mémorisent les préférences choisies, comme la langue.",
+  "analytics": "Analyse",
+  "analyticsDescription": "Nous aident à comprendre l’utilisation du site.",
+  "marketing": "Marketing",
+  "marketingDescription": "Aident à mesurer les publicités et les campagnes.",
+  "acceptAll": "Tout accepter",
+  "rejectAll": "Tout refuser",
+  "customize": "Personnaliser les préférences",
+  "save": "Enregistrer les préférences",
+  "close": "Fermer les préférences",
+  "settings": "Paramètres des cookies",
+  "withdraw": "Retirer le consentement facultatif",
+  "preview": "Aperçu de développement — aucun suivi n’est actif."
+}

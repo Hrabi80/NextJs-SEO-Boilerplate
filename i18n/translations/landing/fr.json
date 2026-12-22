@@ -1,0 +1,62 @@
+{
+  "heroKicker": "Votre partenaire technologique et de croissance",
+  "heroTitleLine1": "Nous concevons des produits numériques.",
+  "heroTitleLine2": "Nous faisons grandir les entreprises, ensemble.",
+  "heroIntro": "Des sites web performants et logiciels sur mesure au SEO et à l’automatisation par l’IA, nous aidons les entreprises ambitieuses à mieux construire, à croître plus intelligemment et à gagner en efficacité.",
+  "heroPrimaryCta": "Collaborons",
+  "heroSecondaryCta": "Découvrir nos réalisations",
+  "heroImageAlt": "Un espace de travail partagé où la vision du client et le studio [[siteName]] relient expériences web, plateformes SaaS et workflows intelligents à une courbe de croissance ascendante.",
+  "workKicker": "Nos réalisations",
+  "workTitle": "De vrais projets. De vrais enjeux business.",
+  "workIntro": "Nous transformons des besoins complexes en solutions numériques concrètes. Chaque projet est l’occasion de résoudre de vrais problèmes, de créer de la valeur et de bâtir quelque chose de durable.",
+  "workViewAll": "Voir tous les projets",
+  "servicesKicker": "Ce que nous faisons",
+  "servicesTitle": "La bonne expertise pour votre prochain défi.",
+  "servicesIntro": "Que vous posiez les bases de votre présence numérique, lanciez un nouveau produit ou amélioriez vos opérations existantes, nous vous aidons à choisir et à mettre en place la bonne technologie.",
+  "services": {
+    "software": {
+      "title": "Ingénierie logicielle",
+      "text": "Logiciels sur mesure, applications métier, tableaux de bord et intégrations conçus autour du fonctionnement de votre organisation."
+    },
+    "web": {
+      "title": "Développement web",
+      "text": "Des sites rapides, responsives et accessibles, pensés pour la performance, l’expérience utilisateur et l’évolutivité à long terme."
+    },
+    "seo": {
+      "title": "Référencement naturel (SEO)",
+      "text": "Des stratégies SEO fondées sur les données, une optimisation technique et des bases de contenu qui rendent votre entreprise plus visible auprès du bon public."
+    },
+    "cms": {
+      "title": "Sites web avec CMS",
+      "text": "Des sites flexibles et faciles à gérer qui donnent à votre équipe la maîtrise de son contenu, sans complexité technique inutile."
+    },
+    "saas": {
+      "title": "Développement SaaS",
+      "text": "Des produits logiciels évolutifs, du MVP jusqu’à des applications prêtes pour la production qui grandissent avec votre activité."
+    },
+    "ai": {
+      "title": "Agents IA et automatisation",
+      "text": "Des solutions d’IA concrètes qui automatisent les tâches répétitives, connectent vos outils et facilitent vos opérations au quotidien."
+    }
+  },
+  "purposeKicker": "L’ingénierie au service d’un objectif",
+  "purposeTitle": "Vos objectifs business passent avant nos choix technologiques.",
+  "purposeIntro": "Nous pensons qu’une bonne technologie commence par la compréhension du problème, pas par le choix de l’outil.",
+  "purpose1Title": "Le business d’abord",
+  "purpose1Text": "Nous comprenons vos objectifs, vos défis et vos clients avant de proposer une solution.",
+  "purpose2Title": "Une ingénierie durable",
+  "purpose2Text": "Nous construisons en pensant performance, sécurité, maintenabilité et évolutivité.",
+  "purpose3Title": "Une collaboration transparente",
+  "purpose3Text": "Une communication claire, des priorités partagées et des points réguliers vous impliquent tout au long du projet.",
+  "purpose4Title": "L’IA là où elle crée de la valeur",
+  "purpose4Text": "Nous utilisons l’intelligence artificielle lorsqu’elle résout de vrais problèmes et améliore l’efficacité de votre activité.",
+  "purpose5Title": "Pensé pour vous appartenir",
+  "purpose5Text": "Vos produits numériques doivent rester compréhensibles, maintenables et adaptables.",
+  "purpose6Title": "Un engagement sur le long terme",
+  "purpose6Text": "Le lancement de votre projet peut marquer le début de votre prochaine étape de croissance.",
+  "faqKicker": "Questions fréquentes",
+  "faqTitle": "Ce que vous aimeriez sans doute savoir.",
+  "faq": {},
+  "metaTitle": "[[siteName]] | Studio logiciel et web",
+  "metaDescription": "Un studio logiciel et web où chaque client devient un partenaire."
+}

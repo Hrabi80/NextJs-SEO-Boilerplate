@@ -1,0 +1,143 @@
+{
+  "metaTitle": "À propos | [[siteName]]",
+  "metaDescription": "[[siteName]] est une entreprise de développement logiciel et de solutions numériques qui conçoit, construit et fait évoluer la technologie avec les entreprises qu’elle accompagne.",
+  "hero": {
+    "kicker": "À propos de [[siteName]]",
+    "title": "Construire la technologie par la collaboration",
+    "intro": "Nous sommes une entreprise de développement logiciel et de solutions numériques qui travaille aux côtés des entreprises pour concevoir, construire et faire évoluer une technologie adaptée à leurs besoins réels.",
+    "cta": "Découvrir notre approche",
+    "note": "Fondé sur des décisions partagées et une ingénierie directe",
+    "panelTitle": "Comment nous travaillons ensemble",
+    "flow": {
+      "roadmap": {
+        "title": "Feuille de route partagée",
+        "text": "Alignement technique régulier",
+        "status": "En continu"
+      },
+      "engineering": {
+        "title": "Ingénierie directe",
+        "text": "Vous échangez avec ceux qui construisent",
+        "status": "Direct"
+      },
+      "iteration": {
+        "title": "Livraison itérative",
+        "text": "Valider, déployer, adapter"
+      }
+    }
+  },
+  "who": {
+    "kicker": "Qui sommes-nous",
+    "title": "Un partenaire d’ingénierie, pas seulement un prestataire.",
+    "paragraphs": [
+      "[[siteName]] est une entreprise de développement logiciel et de solutions numériques qui aide les entreprises à transformer leurs idées, leurs défis et leurs ambitions en une technologie utile.",
+      "Notre expertise couvre le développement web, les logiciels sur mesure, les solutions modernes de gestion de contenu dont Payload CMS, les applications SaaS, le référencement naturel et les solutions basées sur l’IA.",
+      "Nous pensons qu’une technologie utile commence par la compréhension de l’activité qui la porte. En associant expertise technique et collaboration étroite, nous créons des solutions numériques pratiques, fiables et évolutives, conçues pour grandir avec les entreprises que nous accompagnons."
+    ],
+    "commitmentsTitle": "Nos engagements",
+    "commitments": {
+      "purpose": {
+        "title": "Une ingénierie qui a du sens",
+        "text": "Un accès direct à des développeurs expérimentés qui privilégient la clarté et une structure solide plutôt que les effets de mode."
+      },
+      "collaboration": {
+        "title": "Un esprit collaboratif",
+        "text": "Responsabilité partagée, compromis expliqués et décisions prises ensemble tout au long du projet."
+      },
+      "longevity": {
+        "title": "Conçu pour durer",
+        "text": "Des fondations maintenables et évolutives, pensées pour s’adapter sans refontes coûteuses."
+      }
+    }
+  },
+  "drive": {
+    "kicker": "Ce qui nous anime",
+    "title": "Une technologie utile, conçue pour un impact durable.",
+    "mission": {
+      "label": "Notre mission",
+      "statement": "Aider les entreprises à mieux utiliser la technologie grâce à un développement collaboratif, une ingénierie réfléchie et des solutions conçues autour de leurs besoins réels.",
+      "note": "Impact · Exécution concrète"
+    },
+    "vision": {
+      "label": "Notre vision",
+      "statement": "Construire des partenariats technologiques durables où entreprises et équipes techniques travaillent ensemble pour créer, améliorer et faire grandir des solutions numériques.",
+      "note": "Long terme · Partenariats durables"
+    }
+  },
+  "values": {
+    "kicker": "Nos valeurs",
+    "title": "Les principes derrière notre travail.",
+    "items": {
+      "collaboration": {
+        "title": "Collaboration",
+        "text": "Nous travaillons avec nos clients, pas seulement pour eux. Idées, retours et décisions sont partagés ouvertement tout au long de chaque projet.",
+        "note": "Une responsabilité partagée"
+      },
+      "understanding": {
+        "title": "Comprendre avant de construire",
+        "text": "Nous prenons le temps de comprendre les objectifs, les défis et la façon dont les équipes travaillent réellement avant de proposer une solution technique.",
+        "note": "La clarté d’abord"
+      },
+      "quality": {
+        "title": "Qualité d’ingénierie",
+        "text": "Nous privilégions la maintenabilité, la sécurité, la performance et des choix techniques réfléchis qui évitent l’accumulation de dette technique."
+      },
+      "transparency": {
+        "title": "Transparence",
+        "text": "Nous communiquons clairement, partageons l’avancement ouvertement et expliquons les compromis techniques derrière chaque décision."
+      },
+      "evolution": {
+        "title": "Évolution continue",
+        "text": "Nous concevons des solutions modulaires pensées pour l’avenir, afin que vos plateformes grandissent avec votre activité."
+      }
+    }
+  },
+  "approach": {
+    "kicker": "Notre approche collaborative",
+    "title": "Des idées partagées aux solutions durables.",
+    "intro": "Chaque projet est un parcours collaboratif. Nous associons compréhension métier, décisions partagées et expertise technique pour construire des solutions qui évoluent avec vos besoins.",
+    "steps": {
+      "understand": {
+        "stage": "Découvrir",
+        "title": "Comprendre",
+        "text": "Explorer en détail votre activité, vos objectifs, vos contraintes et les besoins de vos utilisateurs.",
+        "note": "Le contexte d’abord"
+      },
+      "codesign": {
+        "stage": "Façonner",
+        "title": "Co-concevoir",
+        "text": "Discuter de l’architecture, définir les priorités et façonner la solution ensemble.",
+        "note": "Des plans partagés"
+      },
+      "build": {
+        "stage": "Développer",
+        "title": "Construire",
+        "text": "Transformer les spécifications partagées en une technologie fiable, sécurisée et prête pour la production.",
+        "note": "Un travail soigné"
+      },
+      "validate": {
+        "stage": "Affiner",
+        "title": "Valider",
+        "text": "Revoir l’avancement, recueillir les retours et affiner la mise en œuvre ensemble.",
+        "note": "Éprouvé en pratique"
+      },
+      "evolve": {
+        "stage": "Grandir",
+        "title": "Faire évoluer",
+        "text": "Accompagner l’amélioration continue à mesure que votre marché et vos utilisateurs évoluent.",
+        "note": "Un suivi continu"
+      }
+    },
+    "loop": "Retours continus : la collaboration a lieu à chaque étape, pas seulement aux jalons."
+  },
+  "expertise": {
+    "kicker": "Ce que nous faisons",
+    "title": "Une expertise technologique construite autour de vos besoins.",
+    "intro": "Nous réunissons ingénierie logicielle, expertise numérique et technologies modernes pour répondre à différents défis métier avec des solutions pratiques et évolutives."
+  },
+  "banner": {
+    "title": "Construisons quelque chose ensemble.",
+    "text": "Parlez-nous de vos objectifs et de vos défis. Nous commencerons par comprendre votre activité avant de proposer une approche technique.",
+    "primary": "Collaborons ensemble",
+    "secondary": "Découvrir nos projets"
+  }
+}

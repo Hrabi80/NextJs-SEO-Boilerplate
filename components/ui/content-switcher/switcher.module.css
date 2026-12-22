@@ -1,0 +1,32 @@
+@media (prefers-reduced-motion: no-preference) {
+  .panel:not([hidden]) {
+    animation: reveal var(--cs-duration-fast) var(--cs-ease-out) both;
+  }
+
+  .progress {
+    animation: fill linear infinite;
+    transform-origin: left;
+  }
+
+  .progress:dir(rtl) {
+    transform-origin: right;
+  }
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0.65;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}

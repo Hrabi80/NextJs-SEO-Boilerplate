@@ -1,0 +1,155 @@
+{
+  "metaTitle": "Conditions d'utilisation | [[siteName]]",
+  "metaDescription": "Lisez les conditions régissant votre utilisation du site [[siteName]], de ses contenus et de nos services.",
+  "pageTitle": "Conditions d'utilisation",
+  "pageKicker": "Mentions légales",
+  "pageIntro": "Ces conditions régissent votre utilisation du site [[siteName]]. Veuillez les lire attentivement avant d'utiliser le site.",
+  "lastUpdated": "Date d'entrée en vigueur : 01/01/2027",
+  "toc": "Sur cette page",
+  "sections": {
+    "intro": "Introduction et acceptation",
+    "purpose": "Objet du site",
+    "services": "Nos services",
+    "contracts": "Contrats clients",
+    "ip": "Propriété intellectuelle",
+    "portfolio": "Portfolio et études de cas",
+    "articles": "Articles et contenus pédagogiques",
+    "acceptable": "Utilisation acceptable",
+    "thirdParty": "Liens vers des tiers",
+    "availability": "Disponibilité et modifications",
+    "futureWorkspace": "Espace client futur",
+    "confidentiality": "Confidentialité et documents clients",
+    "liability": "Responsabilité et avertissements",
+    "governing": "Droit applicable et litiges",
+    "changes": "Modifications et contact"
+  },
+  "intro": {
+    "title": "Introduction et acceptation",
+    "p1": "[[siteName]] est une société d'ingénierie logicielle et de services numériques. Ces conditions d'utilisation régissent votre accès au site web {domain} et son utilisation.",
+    "p2": "En visitant et en utilisant le Site, vous acceptez ces conditions. Si vous n'acceptez pas ces conditions, veuillez ne pas utiliser le Site.",
+    "p3": "Ces conditions ne constituent pas un contrat de prestation de services. Les engagements de services sont régis par des contrats écrits distincts. Voir la section 4 pour plus de détails.",
+    "p4": "Nous pouvons mettre à jour ces conditions de temps à autre. La date d'entrée en vigueur figurant sur cette page indique la date de la dernière révision. La poursuite de l'utilisation du Site après une révision vaut acceptation des conditions mises à jour."
+  },
+  "purpose": {
+    "title": "Objet du site",
+    "p1": "Le Site fournit des informations sur [[siteName]], ses services, son équipe, sa méthode de travail, son portfolio, ses articles et actualités publiés, et les moyens de prise de contact.",
+    "p2": "Le Site est un canal de présentation commerciale et de génération de prospects. Il ne permet pas l'achat direct de services. Toute relation de service est établie par communication directe et par un contrat distinct.",
+    "p3": "Nous publions des articles et des contenus pédagogiques pour partager nos connaissances et démontrer notre expertise. Ces contenus sont fournis à titre informatif général uniquement et ne constituent pas des conseils professionnels."
+  },
+  "services": {
+    "title": "Nos services",
+    "p1": "[[siteName]] propose les catégories de services suivantes :",
+    "items": {
+      "0": "Ingénierie logicielle et développement d'applications sur mesure",
+      "1": "Développement de sites web",
+      "2": "Référencement naturel (SEO)",
+      "3": "Solutions de sites web basées sur un CMS",
+      "4": "Développement d'applications SaaS",
+      "5": "Développement d'agents IA et automatisation des processus"
+    },
+    "p2": "Les descriptions de services figurant sur le Site sont fournies à titre informatif. Elles ne constituent pas automatiquement des offres ou engagements contraignants, et ne définissent pas le périmètre, le tarif ou le délai d'une mission spécifique.",
+    "p3": "Le périmètre précis, les livrables, le calendrier, les tarifs et autres conditions de toute mission sont convenus séparément dans un contrat de prestation de services écrit."
+  },
+  "contracts": {
+    "title": "Contrats clients",
+    "p1": "Lorsque [[siteName]] s'engage à réaliser des travaux pour un client, les conditions de cette mission sont régies par un contrat écrit distinct entre les parties.",
+    "p2": "Ce contrat définira notamment le périmètre des travaux, les livrables, le calendrier, les honoraires et modalités de paiement, la propriété intellectuelle, les garanties éventuelles et les procédures de résolution des litiges.",
+    "p3": "Rien sur ce Site ne crée d'obligation pour [[siteName]] d'accepter une mission particulière ou d'offrir des services à des conditions spécifiques.",
+    "p4": "Si vous souhaitez nous confier une mission, veuillez nous contacter via le Site."
+  },
+  "ip": {
+    "title": "Propriété intellectuelle",
+    "introLabel": "Contenu du site",
+    "p1": "Le design, la mise en page, les contenus rédigés, les graphiques, le code et les publications originales du Site sont la propriété intellectuelle de [[siteName]] ou de ses concédants de licence, sauf indication contraire.",
+    "p2": "Vous pouvez consulter, télécharger et imprimer des éléments du Site pour votre usage personnel et non commercial, à condition de conserver tous les avis de droits d'auteur. Vous ne pouvez pas utiliser le contenu du Site à des fins commerciales sans notre autorisation écrite préalable.",
+    "clientLabel": "Travaux clients et propriété intellectuelle",
+    "p3": "La propriété intellectuelle produite dans le cadre des missions clients est régie par le contrat de prestation applicable. [[siteName]] ne revendique pas la propriété des éléments appartenant aux clients ou fournis par eux.",
+    "thirdPartyLabel": "Contenus tiers",
+    "p4": "Certains contenus du Site peuvent faire référence à des marques commerciales, logos ou éléments appartenant à des tiers. Ces références sont purement descriptives et n'impliquent aucune affiliation ou revendication de propriété au-delà de ce qui est indiqué."
+  },
+  "portfolio": {
+    "title": "Portfolio et études de cas",
+    "p1": "La section portfolio du Site présente des exemples de réalisations de [[siteName]]. Celles-ci peuvent faire référence à de vrais clients, des noms de projets ou des sites web externes.",
+    "p2": "Les références de portfolio sont partagées avec l'accord approprié des clients concernés. [[siteName]] ne revendique pas la propriété des marques, logos ou droits de propriété intellectuelle appartenant à ces clients.",
+    "p3": "Les descriptions des résultats de projets sont fournies de bonne foi sur la base de notre expérience. Elles ne doivent pas être interprétées comme des garanties de résultats équivalents pour d'autres clients ou projets.",
+    "p4": "Si vous êtes un client et avez une préoccupation concernant la description de votre projet, veuillez nous contacter."
+  },
+  "articles": {
+    "title": "Articles et contenus pédagogiques",
+    "p1": "[[siteName]] publie sur le Site des articles, actualités, guides techniques et contenus liés au référencement. Ces contenus sont fournis à titre informatif et pédagogique général uniquement.",
+    "p2": "Bien que nous nous efforcions de maintenir nos contenus publiés à jour et exacts, nous ne garantissons pas qu'ils sont exhaustifs ou sans erreur. Les sujets techniques évoluent rapidement et les recommandations publiées peuvent devenir obsolètes.",
+    "p3": "Rien dans nos articles publiés ne constitue un conseil professionnel juridique, financier, technique ou commercial. Pour des sujets nécessitant un avis professionnel, vous devez consulter un professionnel qualifié.",
+    "p4": "Les articles publiés peuvent contenir des liens vers des ressources externes. [[siteName]] n'est pas responsable du contenu ou de la disponibilité de ces ressources."
+  },
+  "acceptable": {
+    "title": "Utilisation acceptable",
+    "p1": "En utilisant le Site, vous acceptez de n'y recourir qu'à des fins légales et d'une manière qui ne porte pas atteinte aux droits d'autrui.",
+    "prohibitedLabel": "Les activités interdites comprennent notamment :",
+    "prohibited": {
+      "0": "Toute tentative d'accès non autorisé à une partie du Site, de son infrastructure ou de systèmes associés",
+      "1": "L'utilisation du Site pour distribuer du code malveillant, des virus ou des contenus nuisibles",
+      "2": "Toute activité qui entrave la disponibilité, la sécurité ou les performances du Site",
+      "3": "La soumission d'informations fausses, trompeuses ou frauduleuses via tout formulaire ou canal du Site",
+      "4": "L'utilisation du Site à des fins illégales, frauduleuses ou nuisibles",
+      "5": "L'extraction ou le scraping systématique du contenu du Site par des moyens automatisés sans notre autorisation écrite préalable",
+      "6": "L'usurpation d'identité de [[siteName]], de ses membres d'équipe ou de toute autre personne en lien avec le Site"
+    },
+    "p2": "Nous nous réservons le droit d'enquêter sur les activités prohibées et de prendre les mesures appropriées, notamment en restreignant l'accès si nécessaire."
+  },
+  "thirdParty": {
+    "title": "Liens vers des tiers",
+    "p1": "Le Site peut contenir des liens vers des sites web et ressources tiers. Ces liens sont fournis uniquement pour votre commodité.",
+    "p2": "[[siteName]] ne contrôle pas, n'approuve pas et n'assume aucune responsabilité quant au contenu, aux pratiques de confidentialité ou à la disponibilité de tout site externe. Lorsque vous suivez un lien vers un site externe, vous quittez le Site [[siteName]].",
+    "p3": "Votre utilisation de tout site tiers est régie par les conditions et politiques de ce site. Nous vous encourageons à les consulter."
+  },
+  "availability": {
+    "title": "Disponibilité et modifications",
+    "p1": "Nous nous efforçons de maintenir le Site disponible et fonctionnel, mais nous ne pouvons garantir un accès ininterrompu. Le Site peut être temporairement indisponible pour cause de maintenance, de mises à jour, de problèmes techniques ou de circonstances indépendantes de notre volonté.",
+    "p2": "Nous nous réservons le droit de modifier, suspendre ou interrompre tout aspect du Site à tout moment, avec ou sans préavis.",
+    "p3": "[[siteName]] n'est pas responsable des pertes ou désagréments résultant d'interruptions planifiées ou non planifiées du Site."
+  },
+  "futureWorkspace": {
+    "title": "Espace client futur",
+    "notice": "Les fonctionnalités décrites dans cette section sont planifiées pour une version future. Elles ne sont pas encore disponibles et aucun accès ou inscription n'existe actuellement.",
+    "p1": "[[siteName]] prévoit de lancer un espace de travail authentifié pour ses clients, via lequel ils pourront suivre l'avancement des projets, consulter les jalons, échanger des messages avec l'équipe, partager des idées et accéder aux documents partagés.",
+    "p2": "Lorsque cet espace sera disponible, des conditions supplémentaires régiront son utilisation. Celles-ci porteront notamment sur :",
+    "futureItems": {
+      "0": "L'inscription, les identifiants et les obligations de sécurité du compte",
+      "1": "Les usages autorisés et les interdictions dans l'espace de travail",
+      "2": "La gestion des informations confidentielles de projet et des documents fournis par les clients",
+      "3": "La propriété et l'utilisation des documents, commentaires et contenus partagés dans l'espace de travail",
+      "4": "Les règles de collaboration et de conduite acceptables",
+      "5": "Les procédures de suspension ou de résiliation de compte"
+    },
+    "p3": "Rien dans ces conditions d'utilisation ne crée de droits ou d'obligations relatifs à l'espace futur. Les conditions applicables seront communiquées lors de la mise en disponibilité de l'espace.",
+    "p4": "[[siteName]] n'utilisera pas les documents ou autres éléments partagés par les clients dans l'espace à des fins autres que la réalisation des services convenus, sauf obligation légale ou accord séparé."
+  },
+  "confidentiality": {
+    "title": "Confidentialité et documents clients",
+    "p1": "Le Site ne contient que des informations accessibles au public concernant [[siteName]] et ses réalisations. Il n'affiche pas et ne donne pas accès à des informations clients confidentielles.",
+    "p2": "Lorsque [[siteName]] collabore avec un client, toute information confidentielle partagée dans le cadre de cette mission est traitée avec discrétion professionnelle et soumise aux clauses de confidentialité du contrat de prestation applicable.",
+    "p3": "[[siteName]] respecte la propriété de ses clients sur leur propriété intellectuelle et leurs éléments confidentiels. Nous n'utilisons ni ne divulguons les informations confidentielles des clients, sauf dans la mesure nécessaire à la réalisation des services convenus.",
+    "p4": "Si vous soumettez des informations à [[siteName]] via ce Site, ces informations seront traitées conformément à notre Politique de confidentialité."
+  },
+  "liability": {
+    "title": "Responsabilité et avertissements",
+    "p1": "Le Site et ses contenus sont fournis en l'état et selon disponibilité, sans garantie d'aucune sorte, expresse ou implicite, dans la mesure permise par la loi applicable.",
+    "p2": "[[siteName]] ne garantit pas que le Site sera exempt d'erreurs, disponible sans interruption, sécurisé ou que tout défaut sera corrigé. Nous ne garantissons pas l'exactitude ou l'adéquation à un usage particulier des informations figurant sur le Site.",
+    "p3": "Dans la mesure permise par la loi applicable, [[siteName]] ne saurait être tenue responsable de tout préjudice indirect, accessoire, spécial ou consécutif résultant de votre utilisation du Site.",
+    "p4": "Rien dans ces conditions n'exclut ni ne limite la responsabilité pour des faits qui ne peuvent être exclus ou limités en vertu de la loi applicable, notamment la responsabilité pour fraude ou préjudice corporel causé par négligence.",
+    "p5": "Ces limitations s'appliquent quelle que soit la forme de l'action, en responsabilité contractuelle, délictuelle ou autre."
+  },
+  "governing": {
+    "title": "Droit applicable et litiges",
+    "p1": "Ces conditions d'utilisation sont régies par le droit applicable, sans préjudice des droits impératifs dont vous bénéficiez en matière de protection des consommateurs ou des données personnelles.",
+    "p2": "En cas de litige lié à votre utilisation du Site, nous vous encourageons à nous contacter en premier lieu pour chercher une résolution amiable.",
+    "p4": "Rien dans cette section n'affecte vos droits impératifs en vertu du droit de votre résidence habituelle."
+  },
+  "changes": {
+    "title": "Modifications et contact",
+    "p1": "[[siteName]] peut réviser ces conditions d'utilisation à tout moment. La date d'entrée en vigueur figurant en haut de cette page reflète la dernière révision. Nous prendrons des mesures raisonnables pour informer les utilisateurs des modifications substantielles.",
+    "p2": "La poursuite de l'utilisation du Site après toute révision vaut acceptation des conditions mises à jour.",
+    "p3": "Si vous avez des questions concernant ces conditions ou le Site, veuillez nous contacter :",
+    "contactLabel": "Contact :"
+  }
+}

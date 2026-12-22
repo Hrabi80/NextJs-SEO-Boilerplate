@@ -1,0 +1,73 @@
+{
+  "actions": {
+    "contact": "Collaborons ensemble",
+    "work": "Découvrir nos projets"
+  },
+  "serviceListTitle": "Nos services",
+  "pages": {
+    "services": {
+      "metaTitle": "Services | [[siteName]]",
+      "metaDescription": "Logiciels sur mesure, développement web, SEO, CMS, SaaS et automatisation par l’IA adaptés à vos besoins.",
+      "title": "La technologie au service de votre activité.",
+      "intro": "Nous aidons les startups, PME et entreprises établies en Tunisie et à l’international à concevoir, créer et améliorer des produits numériques utiles.",
+      "sections": [
+        {
+          "title": "Comprendre le besoin",
+          "text": "Nous commençons par vos objectifs, vos utilisateurs et vos méthodes de travail. Ce contexte permet de définir un périmètre adapté et une approche technique pertinente."
+        },
+        {
+          "title": "Créer pour un usage réel",
+          "text": "Nous réalisons des logiciels sur mesure, des sites web et CMS, des produits SaaS, du SEO technique et de l’automatisation par l’IA. Nous privilégions l’adéquation, l’accessibilité, la performance et la maintenabilité."
+        },
+        {
+          "title": "Améliorer dans la durée",
+          "text": "Après la mise en ligne, nous pouvons poursuivre avec la maintenance, le support et des évolutions adaptées à vos besoins."
+        }
+      ]
+    },
+    "process": {
+      "metaTitle": "Notre méthode | [[siteName]]",
+      "metaDescription": "Une méthode collaborative, de la compréhension de vos besoins à la livraison et aux améliorations continues.",
+      "title": "Un parcours clair, du besoin à la solution.",
+      "intro": "La méthode dépend du projet. Nous rendons le travail visible, partageons les décisions et relions les choix techniques à vos objectifs.",
+      "sections": [
+        {
+          "title": "1. Comprendre",
+          "text": "Nous échangeons sur vos objectifs, vos utilisateurs, vos outils et vos contraintes, puis définissons le résultat attendu."
+        },
+        {
+          "title": "2. Définir l’approche",
+          "text": "Ensemble, nous établissons un périmètre, des priorités et un plan adaptés. Les options et leurs compromis sont expliqués avant le démarrage."
+        },
+        {
+          "title": "3. Concevoir et développer",
+          "text": "Nous avançons par étapes, partageons l’avancement et recueillons vos retours pour garder la solution alignée sur vos besoins."
+        },
+        {
+          "title": "4. Accompagner et améliorer",
+          "text": "Nous préparons la mise en ligne et pouvons poursuivre avec la maintenance, le support et des améliorations."
+        }
+      ]
+    },
+    "contact": {
+      "metaTitle": "Collaborons ensemble | [[siteName]]",
+      "metaDescription": "Parlez à [[siteName]] de vos besoins en logiciel, web, SEO ou automatisation."
+    },
+    "careers": {
+      "metaTitle": "Carrières | [[siteName]]",
+      "metaDescription": "Découvrez l’approche de [[siteName]], un studio collaboratif d’ingénierie logicielle et web.",
+      "title": "Un travail réfléchi, construit ensemble.",
+      "intro": "Nous valorisons la curiosité, une communication claire et le souci de la qualité et de la pérennité du travail réalisé avec nos clients.",
+      "sections": [
+        {
+          "title": "Notre manière de travailler",
+          "text": "Notre approche est collaborative : comprendre le problème, décider avec transparence et construire des solutions faciles à maintenir."
+        },
+        {
+          "title": "Postes actuellement ouverts",
+          "text": "Aucun poste n’est publié sur cette page pour le moment. Nous n’affichons pas d’offres hypothétiques ; cette page sera mise à jour lorsqu’un poste sera disponible."
+        }
+      ]
+    }
+  }
+}
